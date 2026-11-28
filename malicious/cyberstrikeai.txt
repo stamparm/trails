@@ -4533,6 +4533,7 @@ http://89.33.93.15
 161886.xyz
 168api.dpdns.org
 185-242-3-106.cprapid.com
+192-255-232-161.sslip.io
 1panel.hlw.work
 1panel.sakanapi.cn
 2.ugskbbdkjdh.shop
@@ -4543,16 +4544,20 @@ http://89.33.93.15
 3.ugskbbdkjdh.shop
 36984.com
 38-76-190-168.sslip.io
+3c4k.top
 3p.star-health.in
 43-240-15-169.sslip.io
 43.130.41.198.nip.io
 45-207-214-58.sslip.io
 45.207.194.71.nip.io
 52ikan.com
+551kefu.com
+551kefu1.com
 64-177-11-155.sslip.io
 653636.xyz
 778844.xyz
 780707.xyz
+7x4k.top
 80.76.49.28.sslip.io
 8366663.com
 8366665.com
@@ -4567,6 +4572,7 @@ http://89.33.93.15
 a.hga5999.com
 a2.softdc.cn
 abc.ahshop.eu.cc
+account.wow-jav.com
 admin.9tian.app
 admin.jsuite.online
 admin.y9r8.my
@@ -4640,6 +4646,7 @@ cheapai.fun
 cicada-dev.eu.cc
 cl0ud.ggff.net
 claw.sakanapi.cn
+clawd.wow-jav.com
 cloud.geosson.bid
 coexk.com
 cometsa.top
@@ -4655,6 +4662,7 @@ cs.hankaigc.xyz
 cs.mseteam.ru
 cs.sany.ac.cn
 cs.wydwlh.icu
+csa-95-182-95-63.sslip.io
 csa.36984.com
 csa.pilo.eu.cc
 csai.hkinfosecurity.com
@@ -4713,6 +4721,7 @@ cyberstrikeai.n8naiworks.us.kg
 cyberstrikeai.tuyi.me
 cyhkj.xyz
 d-dip.eu.cc
+dbky.com.cn
 deeptutor.honghub.cloud
 dmarc.temporaryfencingdarwin.com
 dn.y9r8.my
@@ -4728,8 +4737,11 @@ elysia01.work
 email.sakanapi.cn
 errorfixer.net
 evitewasg.shop
+fafa456thai.com
 ffstem.com
+fhthyhrt.com
 fortvector.vip
+freemusicsw.ggff.net
 frps.y9r8.my
 ftp.majmue.com
 fuhuagoogle.top
@@ -4753,6 +4765,7 @@ hounded.internet-money.xyz
 hsgjssx.com
 huiyetalk.duckdns.org
 huoshan.sbs
+img.dbky.com.cn
 imim.us.cc
 install.sloe.de5.net
 ipa.jayson.top
@@ -4774,6 +4787,7 @@ knowledge-platform.org
 ks2csai.z321.de
 kuaishou.czliugong.com
 kwaisg.xyz
+kx73.top
 lapluz.xyz
 link.falconter.com
 logicloft.website
@@ -4783,6 +4797,7 @@ ls.10086.jp
 luck.dpmz.top
 luodi.huoshan.sbs
 lwkj-lw.cc.cd
+m.fafa456thai.com
 magma.alishuhui.top
 mail.hlr.ac.cn
 mail.jayson.top
@@ -4827,9 +4842,11 @@ p1.vantoi.cc
 p3.justodo.shop
 pabl0esc.app
 peaceful-solomon.94-23-35-36.plesk.page
+pentest.freemusicsw.ggff.net
 pentest.lamman.men
 pentest.relink.digital
 ph.justodo.shop
+pikap.id
 ping.sakanapi.cn
 pojie.456781.xyz
 prezzopro.it
@@ -4843,6 +4860,7 @@ scan.bossjyt.us.ci
 scan.jueqiai.com
 scan.tk.qdbox.cn
 sd2-api.com
+sdbnh.com
 sec.syc007.online
 security.ccocc.cyou
 sentrynode.stellarlinx.com
@@ -4872,6 +4890,8 @@ svidd.vip
 svido.vip
 svipadmin.banggood.cc
 syc007.online
+t4.ufafun087.cc
+teams.wow-jav.com
 tebkao.lol
 temporaryfencingdarwin.com
 test.an-6.cn
@@ -4888,8 +4908,16 @@ tradehug.com
 ttgadget.tech
 tunnel.fuhuagoogle.top
 uadtpay.vip
+ufa-th.vip
+ufa078.co
 ufa087.top
+ufafun087.cc
 ufafun350.net
+ufafusionvip.com
+ufaplay100.cc
+ufaplay350.net
+ufaplay747.co
+ufavip087.vip
 ugskbbdkjdh.shop
 us.619.pp.ua
 useapi.cloud
@@ -4914,6 +4942,7 @@ wiki.geosson.bid
 wispsalesinvoiceservices.com
 wodea.co
 work.livis.cloud
+wow-jav.com
 writer.sakanapi.cn
 ws.aq-fi.com
 wudiseep.xyz
@@ -4925,6 +4954,7 @@ xn--6by55d9x6b.com
 xn--djrz97j.top
 xs4.xs1.ccwu.cc
 xss.bossjyt.us.ci
+xuanshuo.shop
 xufeng.asia
 xytgylgs.com
 y9r8.my
@@ -4939,6 +4969,7 @@ zen-hopper.94-23-35-36.plesk.page
 zerodusk.online
 zhuce001.de5.net
 zhuce0417003.cc.cd
+zj.ufaplay350.net
 zsggp.cc
 
 # Reference: https://x.com/LandscapeThreat/status/2117742767593939376
