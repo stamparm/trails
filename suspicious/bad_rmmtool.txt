@@ -25128,4 +25128,5 @@ paduaacademy.screenconnect.com
 
 # Reference: https://www.virustotal.com/gui/file/c6a1596683b06f872b2439ee092473a97468df083cb023868bba31d319356458/detection
 
+135.136.148.250:8040
 135.136.148.250:8041
