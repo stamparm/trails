@@ -24006,6 +24006,12 @@ http://43.228.157.249
 
 fcdnbovres.cc
 
+# Reference: https://x.com/Malwarehunterr/status/2128886202036335077
+
+capcha-cloudflareflash.com
+capcha-cloudflash.com
+securityclaudefile.com
+
 # Generic
 
 /clickfix-callback
