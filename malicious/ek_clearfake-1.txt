@@ -24010,7 +24010,11 @@ fcdnbovres.cc
 
 capcha-cloudflareflash.com
 capcha-cloudflash.com
+driftfuturedev.surf
 securityclaudefile.com
+8nr.driftfuturedev.surf
+d1uol.driftfuturedev.surf
+
 
 # Generic
 
