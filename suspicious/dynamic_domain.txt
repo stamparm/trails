@@ -3785,3 +3785,11 @@ hyperhost.icu
 # Reference: https://www.virustotal.com/gui/domain/dyndns.sonah.xyz/relations
 
 dyndns.sonah.xyz
+
+# Reference: https://www.virustotal.com/gui/domain/jaycloudlab.com/relations
+
+jaycloudlab.com
+
+# Reference: https://www.virustotal.com/gui/domain/cloudbarfbag.com/relations
+
+cloudbarfbag.com
