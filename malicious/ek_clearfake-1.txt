@@ -24017,6 +24017,12 @@ securityclaudefile.com
 8nr.driftfuturedev.surf
 d1uol.driftfuturedev.surf
 
+# Reference: https://www.cyberproof.com/blog/inside-the-slaiclind-clickfix-attack-chain/
+
+fudcomcheck.art
+ttctsslre20.cc
+tthcsslread21.cc
+
 # Generic
 
 /clickfix-callback
