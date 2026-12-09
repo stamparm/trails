@@ -42417,7 +42417,7 @@ agenticir.si
 ai.falconter.com
 ai.vip.vn
 aihub.adaptivegroups.asia
-aikernel.qzz
+aikernel.qzz.io
 aiyacaps.dev
 akkhalin.tech
 akongjoget888.com
@@ -42920,7 +42920,6 @@ genflow.id
 gestion-orpi.com
 getdeployer.fun
 getmiside.lol
-ggff.net
 ghost.artku.my.id
 ginernet.com
 gitlab.derebass.ru
@@ -43187,7 +43186,7 @@ sharifjon.uz
 shieldai.my.id
 siba.systems
 sigraman.com
-silviu.k3s
+silviu.k3s.edw.ro
 skaibase.com.edw.ro
 skinvaluer.com
 skynetattack.tailde235a.ts.net
