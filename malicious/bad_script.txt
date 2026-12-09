@@ -10829,6 +10829,10 @@ drvdb9rcebidk.cloudfront.net
 /api/attack
 /api/attacks
 
+# Reference: https://x.com/MalGamy12/status/2130747041139548629
+
+/NemesIIS-CVE-2026-142748.py
+
 # Generic
 
 /5c0ca79.php
