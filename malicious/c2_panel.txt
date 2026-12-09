@@ -2324,6 +2324,10 @@ vmt-metaltehnik.de
 
 122.51.94.36:8443
 
+# Reference: https://x.com/Malwarehunterr/status/2130707387439013977
+
+95.133.161.154:7443
+
 # Generic
 
 /admin_123/auth.php
