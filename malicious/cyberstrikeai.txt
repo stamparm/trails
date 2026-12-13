@@ -4439,6 +4439,7 @@ http://89.33.93.15
 74.207.235.11:3456
 74.207.235.125:1133
 74.207.235.125:8080
+74.214.175.192:443
 74.48.162.10:8080
 74.50.66.162:8080
 74.91.22.226:443
@@ -5045,6 +5046,7 @@ ai.wechatupdate.help
 ai.wodea.co
 ai.xn--6by55d9x6b.com
 ai.xzloveqing.top
+ai16888vip.com
 aiceshi8.com
 aics.openbi.us
 aihek.hkxe.fun
@@ -5082,6 +5084,7 @@ blueoakassets.com
 bossjyt.us.ci
 bouzoukidetroit.com
 brute.host
+bt.xinge168.net
 bt.yuyuya.xin
 btciuls.icu
 bulianrenww.vip
@@ -5204,6 +5207,7 @@ deeptutor.honghub.cloud
 demo.bikemaxthailand.com
 demo.loner-archer.asia
 dev.wow-jav.com
+dl.xinge168.net
 dmarc.temporaryfencingdarwin.com
 dn.y9r8.my
 douyin.czliugong.com
@@ -5351,6 +5355,7 @@ p1.vantoi.cc
 p3.justodo.shop
 p82.sq9.745928.shop
 pabl0esc.app
+pan.xinge168.net
 peaceful-solomon.94-23-35-36.plesk.page
 pentest.freemusicsw.ggff.net
 pentest.lamman.men
@@ -5388,6 +5393,7 @@ sentrynode.stellarlinx.com
 shamesilo.store
 share.sakanapi.cn
 shen8588.com
+sj.xinge168.net
 sloe.de5.net
 snhg.l2.ink
 sniffer.cloud
@@ -5490,6 +5496,7 @@ wydwlh.icu
 x7x8w.gayet7.com
 xinge168.net
 xioskins.com
+xj.xinge168.net
 xn--11x805d.club
 xn--6by55d9x6b.com
 xn--djrz97j.top
