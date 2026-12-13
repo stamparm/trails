@@ -2337,6 +2337,12 @@ vmt-metaltehnik.de
 
 31.57.147.144:4444
 
+# Reference: https://x.com/Fact_Finder03/status/2131783776326099318
+# TITLE-HOST/ip=BotNet Lab — C2 Dashboard
+
+164.92.221.6:8081
+164.92.221.6:8765
+
 # Generic
 
 /admin_123/auth.php
