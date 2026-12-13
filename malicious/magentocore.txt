@@ -15680,6 +15680,7 @@ velumix.cfd
 vetflex.icu
 vexaro.click
 vexor.pics
+vexora.skin
 vexora.surf
 veynor.click
 vignin.baby
@@ -15733,6 +15734,7 @@ zevar.rest
 zoltarq.rest
 zorvane.online
 zorven.sbs
+zorvex.sbs
 zorvik.xyz
 zylar.space
 zypher.cfd
