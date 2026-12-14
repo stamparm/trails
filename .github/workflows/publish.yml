@@ -252,5 +252,6 @@ jobs:
               if [ "$day" -ge "$cutoff" ]; then continue; fi
               case " $kept_months " in *" $month "*) ;; *) kept_months="$kept_months $month"; continue ;; esac
               echo "[i] pruning $tag"
-              gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag
+              gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --yes --cleanup-tag \
+                || echo "::warning::could not prune $tag, the next publish retries"
             done
