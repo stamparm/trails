@@ -19686,6 +19686,7 @@ cdn-in-flare.com
 cookiescriptcdn.com
 d2.fbootstrapcdn.com
 fbootstrapcdn.com
+fontsarchive.com
 ggle-analtics.com
 jsdelivrr.net
 
