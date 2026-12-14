@@ -19687,6 +19687,7 @@ cookiescriptcdn.com
 d2.fbootstrapcdn.com
 fbootstrapcdn.com
 fontsarchive.com
+gg-lazcdn.com
 ggle-analtics.com
 jsdelivrr.net
 
