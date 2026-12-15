@@ -25168,3 +25168,8 @@ http://64.224.17.231
 
 45.66.150.24:8040
 45.66.150.24:8041
+
+# Reference: https://www.virustotal.com/gui/file/b5bd3dbea75611f38da00a40ac05b63ea9b9c8f6c25d47e2a5ebac14425e4bbe/detection
+
+185.176.220.239:8041
+relay.gamedbd.com
