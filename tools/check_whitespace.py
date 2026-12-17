@@ -5,6 +5,9 @@ Fails on a tab, a carriage return, whitespace at either end of a line, a blank f
 of blank lines, a blank last line, or a missing final newline. Every one of these has been
 committed here (most often by a web editor), and every one is invisible in a review.
 
+Also fails on a '# Reference:' with no trails under it, i.e. a blank line between it and the next
+'# Reference:'. The fix joins the two, so no reference is lost and nobody has to decide anything.
+
     python3 tools/check_whitespace.py          # report, exit 1 on findings
     python3 tools/check_whitespace.py --fix    # rewrite the offending files
 
@@ -26,7 +29,20 @@ def normalize(text):
         out.append(line)
     while out and out[-1] == "":
         out.pop()
+    out = [line for i, line in enumerate(out) if not orphan(out, i)]
     return "\n".join(out) + "\n" if out else ""
+
+
+def orphan(lines, i):
+    """Is lines[i] the blank line that leaves the reference above it with no trails?"""
+    if lines[i] != "" or i + 1 >= len(lines) or not lines[i + 1].startswith("# Reference:"):
+        return False
+    j = i - 1
+    while j >= 0 and lines[j].startswith("#"):
+        if lines[j].startswith("# Reference:"):
+            return True
+        j -= 1
+    return False
 
 
 def problems(raw):
@@ -47,6 +63,8 @@ def problems(raw):
             yield number, "blank last line"
         elif line == "" and lines[number - 2] == "":
             yield number, "second blank line in a row"
+        elif orphan(lines, number - 1):
+            yield number - 1, "reference with no trails under it"
 
 
 def main(argv):
@@ -73,7 +91,7 @@ def main(argv):
         for number, what in where:
             print("      %s:%d  %s" % (path, number, what))
     if bad and not fix:
-        print("[!] %d file(s) with stray whitespace: run 'python3 tools/check_whitespace.py --fix'" % len(bad))
+        print("[!] %d file(s) with stray whitespace or an orphan reference: run 'python3 tools/check_whitespace.py --fix'" % len(bad))
         return 1
     print("[i] %s" % ("%d file(s) normalized" % len(bad) if fix else "whitespace is clean"))
     return 0
