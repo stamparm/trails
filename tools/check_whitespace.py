@@ -5,13 +5,13 @@ Fails on a tab, a carriage return, whitespace at either end of a line, a blank f
 of blank lines, a blank last line, or a missing final newline. Every one of these has been
 committed here (most often by a web editor), and every one is invisible in a review.
 
-Also fails on a '# Reference:' with no trails under it, i.e. a blank line between it and the next
-'# Reference:'. The fix joins the two, so no reference is lost and nobody has to decide anything.
+Also fails on a '# Reference:' with no trails under it (a blank line, then the next '# Reference:'):
+its trails were deleted and it was left behind. The fix deletes it.
 
     python3 tools/check_whitespace.py          # report, exit 1 on findings
     python3 tools/check_whitespace.py --fix    # rewrite the offending files
 
-A fix never changes an entry: 'git diff -w --ignore-blank-lines' stays empty.
+A fix never changes an entry: it only deletes blank lines, whitespace and orphan references.
 """
 
 import os
@@ -29,7 +29,14 @@ def normalize(text):
         out.append(line)
     while out and out[-1] == "":
         out.pop()
-    out = [line for i, line in enumerate(out) if not orphan(out, i)]
+    kept = []
+    for i, line in enumerate(out):
+        if orphan(out, i):
+            while kept and kept[-1].startswith("# Reference:"):
+                kept.pop()
+            continue
+        kept.append(line)
+    out = kept
     return "\n".join(out) + "\n" if out else ""
 
 
