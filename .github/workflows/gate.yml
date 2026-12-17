@@ -47,8 +47,8 @@ jobs:
 
       # Entries that can never match: a non-ASCII key idna refuses, a wire form
       # VALID_DNS_NAME_REGEX rejects, a last label in IGNORE_DNS_QUERY_SUFFIXES, a malformed address.
-      # Also a sinkhole address listed as some family's C2. Reports (without failing) the trails a
-      # whitelisted parent domain shadows.
+      # Also a sinkhole address listed as some family's C2, and a name data/whitelist.txt carries
+      # (the build drops it: wordpress.org in malware/fakeapp.txt, maltrail#19678).
       #
       # --strict: the warnings fail too. Each one is a class removed by hand in 2026-11 (hosts-file
       # pastes, link-local and IPv4-mapped IPv6, a sandbox's search domain glued onto a name, a
