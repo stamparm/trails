@@ -29,6 +29,26 @@ def normalize(text):
     return "\n".join(out) + "\n" if out else ""
 
 
+def problems(raw):
+    """(line, what) for each offending line, so the report says where to look (#19664)."""
+    lines = raw.split("\n")
+    if lines[-1] == "":
+        lines.pop()                       # the final newline itself
+    elif raw:
+        yield len(lines), "no final newline"
+    for number, line in enumerate(lines, 1):
+        if "\r" in line:
+            yield number, "carriage return"
+        elif line != line.strip(" \t"):
+            yield number, "space or tab at the start or end"
+        elif line == "" and number == 1:
+            yield number, "blank first line"
+        elif line == "" and number == len(lines):
+            yield number, "blank last line"
+        elif line == "" and lines[number - 2] == "":
+            yield number, "second blank line in a row"
+
+
 def main(argv):
     fix = "--fix" in argv
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -44,12 +64,14 @@ def main(argv):
                 clean = normalize(raw)
                 if clean == raw:
                     continue
-                bad.append(os.path.relpath(path, root))
+                bad.append((os.path.relpath(path, root), list(problems(raw))[:5]))
                 if fix:
                     with open(path, "wb") as f:
                         f.write(clean.encode("utf-8", "surrogateescape"))
-    for path in bad:
+    for path, where in bad:
         print("%s %s" % ("[fixed]" if fix else "[!]", path))
+        for number, what in where:
+            print("      %s:%d  %s" % (path, number, what))
     if bad and not fix:
         print("[!] %d file(s) with stray whitespace: run 'python3 tools/check_whitespace.py --fix'" % len(bad))
         return 1
