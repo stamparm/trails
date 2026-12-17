@@ -19700,6 +19700,10 @@ jsdelivrr.net
 puhomu.com
 spectrum.bigbullmarketing.com
 
+# Reference: https://x.com/sdcyberresearch/status/2133517177751756820
+
+qzmxui.com
+
 # Generic
 
 /assets/lfg.js
