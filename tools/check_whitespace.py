@@ -5,8 +5,9 @@ Fails on a tab, a carriage return, whitespace at either end of a line, a blank f
 of blank lines, a blank last line, or a missing final newline. Every one of these has been
 committed here (most often by a web editor), and every one is invisible in a review.
 
-Also fails on a '# Reference:' with no trails under it (a blank line, then the next '# Reference:'):
-its trails were deleted and it was left behind. The fix deletes it.
+Also fails on a block of nothing but '# Reference:' lines with no trails under it (a blank line,
+then the next '# Reference:'): its trails were deleted and it was left behind. The fix deletes it.
+A block with a note in it is left alone.
 
     python3 tools/check_whitespace.py          # report, exit 1 on findings
     python3 tools/check_whitespace.py --fix    # rewrite the offending files
@@ -46,10 +47,10 @@ def orphan(lines, i):
         return False
     j = i - 1
     while j >= 0 and lines[j].startswith("#"):
-        if lines[j].startswith("# Reference:"):
-            return True
+        if not lines[j].startswith("# Reference:"):
+            return False                  # a note in the block says something: not ours to delete
         j -= 1
-    return False
+    return j < i - 1
 
 
 def problems(raw):
