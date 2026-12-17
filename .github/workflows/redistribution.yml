@@ -103,6 +103,9 @@ jobs:
           # pfBlockerNG-devel, MobSF and MobileAudit were all pulling a 404 (#19620). Published
           # here beside the aggregate now, by publish.yml.
           https://github.com/stamparm/trails/releases/latest/download/maltrail-malware-domains.txt
+          # The same file as plain text without redirects, for clients that fail on the release URL
+          # (an Android blocker reported "Download failed", maltrail#19679). Force-pushed by publish.yml.
+          https://raw.githubusercontent.com/stamparm/trails/blocklist/maltrail-malware-domains.txt
           URLS
           [ "$fail" = "0" ] || {
             echo "::error::a URL that redistributors depend on is no longer served - moving a file here breaks their feed silently"

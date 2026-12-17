@@ -179,5 +179,8 @@ or [pull request](https://github.com/stamparm/trails/pulls).
 
 A domain-only list derived from the `malware/` static trails is published at
 [`maltrail-malware-domains.txt`](https://github.com/stamparm/trails/releases/latest/download/maltrail-malware-domains.txt).
+The same file is at
+[`raw.githubusercontent.com/stamparm/trails/blocklist/maltrail-malware-domains.txt`](https://raw.githubusercontent.com/stamparm/trails/blocklist/maltrail-malware-domains.txt)
+for clients that fail on a release download, such as some Android blockers.
 
 It can be used as an input to DNS filtering systems, subject to the terms in [`LICENSE.md`](https://github.com/stamparm/trails/blob/main/LICENSE.md). Operators should review and test it before enabling blocking, as threat-intelligence lists can contain false positives or indicators that are not appropriate for every environment.

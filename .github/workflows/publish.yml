@@ -210,6 +210,24 @@ jobs:
             "$GITHUB_WORKSPACE/maltrail-malware-domains.txt" \
             "$GITHUB_WORKSPACE/maltrail-malware-domains.txt.sha256"
 
+      # The blocklist again at https://raw.githubusercontent.com/stamparm/trails/blocklist/maltrail-malware-domains.txt:
+      # text/plain, no redirects. Some clients fail on the release URL, which is two redirects to a signed
+      # octet-stream (an Android blocker said "Download failed", maltrail#19679). One orphan commit,
+      # force-pushed, so the branch never grows a history; a push by GITHUB_TOKEN triggers no workflow.
+      - name: Blocklist on a branch
+        if: steps.changed.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          dir=$(mktemp -d)
+          cp "$GITHUB_WORKSPACE/maltrail-malware-domains.txt" "$GITHUB_WORKSPACE/maltrail-malware-domains.txt.sha256" "$dir/"
+          cd "$dir"
+          git init -q -b blocklist
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "${{ steps.tag.outputs.name }}"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" blocklist
+
       # Same keyless mechanism the maltrail release workflow uses, so there is no signing key to
       # hold or rotate. Verify with: gh attestation verify trails.csv.gz --repo stamparm/trails
       - name: Attest
