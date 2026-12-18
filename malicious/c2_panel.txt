@@ -2371,6 +2371,7 @@ http://85.187.195.76
 /c2/commands/
 /c2/register/
 /c2/sender/
+/c2/upload/
 
 # Generic
 
