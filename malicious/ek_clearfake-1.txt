@@ -24431,6 +24431,10 @@ rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 vma75-ckyvdz1.rotexweer-riseup-net-5-ffe3-eb2923.workers.dev
 wertooo174.workers.dev
 
+# Reference: https://x.com/Malwarehunterr/status/2134316959919726748
+
+deep-seek-welcome.kozow.com
+
 # Generic
 
 /clickfix-callback
