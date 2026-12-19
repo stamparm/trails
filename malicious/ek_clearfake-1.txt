@@ -24402,6 +24402,19 @@ weaveportlabs.com
 whatsjsme.com
 winterproof.center
 
+# Reference: https://scanmalware.com/hunts/648ba80f-aacb-4bf2-a64a-83ca01d266c2
+
+bkn-externetservice.com
+expdapartas.com
+expedlapartncentral.com
+expedlapartnercental.com
+expedlapartrcentsral.com
+expedlapartrncental.com
+expedlaprtnercentrail.com
+expelaparherscemtrals.com
+external-bkn.com
+portal-bkn-externet.com
+
 # Generic
 
 /clickfix-callback
