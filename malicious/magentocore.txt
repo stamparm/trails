@@ -19791,10 +19791,54 @@ userway-static.s3.amazonaws.com
 187.52.42.25:40000
 
 # Reference: https://x.com/Scott_Helme/status/2134989329571205364
+# Reference: https://www.virustotal.com/gui/ip-address/43.255.159.68/relations
 
+bofagu.com
+cuxjib.com
+dowoji.com
+feheto.com
+fogeri.com
+fupitu.com
+gehedo.com
+gilisu.com
+hekogu.com
+hiwifu.com
+jesumu.com
+jihiha.com
+jqxvaz.com
+jvzxoq.com
+megudu.com
+nipuli.com
+numumo.com
+nuvuki.com
+qevzum.com
+qirxul.com
 qvzxen.com
+qzxjiv.com
+rafuhu.com
 selusogrowh.com
+silubo.com
+sisipe.com
 sugage.com
+sutevu.com
+taruke.com
+topadi.com
+tupegu.com
+vafehi.com
+viwefu.com
+vuhiwu.com
+vzqxim.com
+wexzup.com
+wivevi.com
+wusefa.com
+wzqvix.com
+xqjvuz.com
+xzwqen.com
+yovqem.com
+zjxwqa.com
+zqvjom.com
+zqwvex.com
+zvxqur.com
 
 # Generic
 
