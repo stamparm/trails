@@ -26992,3 +26992,8 @@ zoomrecording.us
 zps1.to
 zps1.top
 zylatech.com
+
+# Reference: https://x.com/SquiblydooBlog/status/2135359700363260358
+# Reference: https://rogueauthority.org/cra-assessment-notice-iso-screenconnect-basicrmm
+
+commercialblue.screenconnect.com
