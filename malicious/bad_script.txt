@@ -10862,6 +10862,11 @@ drvdb9rcebidk.cloudfront.net
 /api/cmd?computer=
 /api/command?computer=
 
+# Reference: https://x.com/smica83/status/2135412534630891682
+
+/FpttLZbB/PO-DE2622042342.js
+/PO-DE2622042342.js
+
 # Generic
 
 /5c0ca79.php
