@@ -27011,3 +27011,9 @@ http://16.192.219.212
 16.192.219.212:443
 swiftvtu.com
 hub.swiftvtu.com
+
+# Reference: https://x.com/tdatwja/status/2135282225382031508
+# Reference: https://x.com/tdatwja/status/2135282227860897839
+
+43.198.45.88:8040
+43.198.45.88:8041
