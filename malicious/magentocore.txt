@@ -19904,6 +19904,10 @@ sentry-34c.workers.dev
 shannon-swift.workers.dev
 userway-static.s3.amazonaws.com
 yoyonarii.workers.dev
+/_cf/ice
+/_cf/rel
+/pay/gateway/api
+/pay/gateway/oob
 
 # Generic
 
