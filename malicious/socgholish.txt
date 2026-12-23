@@ -3593,7 +3593,6 @@ suspicious-noed.absolutecache.com
 
 # Reference: https://www.virustotal.com/gui/ip-address/128.254.207.135/relations
 
-http://128.254.207.135
 distributors.commdistinc.com
 asu.distributors.commdistinc.com
 bfdj.distributors.commdistinc.com
@@ -4552,11 +4551,6 @@ customer.aaddigitalstrategies.com
 # Reference: https://www.virustotal.com/gui/file/ae0447bc6ba0fdabbdf832d548879aca2fb1f9f64fe9668bb0a3a469ffc10868/detection
 
 gemini.1stpagegold.com
-
-# Reference: https://x.com/malware_traffic/status/1884476331821326816
-# Reference: https://www.malware-traffic-analysis.net/2025/01/28/index.html
-
-http://147.45.47.98
 
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2025-02-13-v10859/2441
 # Reference: https://www.virustotal.com/gui/file/e9d40289741116602c57f73b9b42747dd42b3a9bb3ecc965c918cc0844badb22/detection
