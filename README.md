@@ -168,6 +168,9 @@ Open a pull request. An indicator needs:
    customers. Take a name from one only if something else speaks against it too: a fresh
    registration, a lure in the name, a sample that talks to it. A real site that was hacked goes in
    as a full URL.
+6. **An attack, not a product.** Somebody who hosts an AI agent, an API gateway or a scanner for
+   themselves is not an indicator, whatever its login page is called. A tool belongs here when it was
+   built to attack or when that one server was seen attacking.
 
 The gate will tell you if an entry can never match or hits a canary. It cannot tell you whether the
 indicator is *correct*; that is what the reference is for.
