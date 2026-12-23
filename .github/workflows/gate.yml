@@ -106,6 +106,20 @@ jobs:
               --allow-file tests/canaries-allow.txt
           done
 
+      # The same for sites that are not popular, only real: 296,000 names that sit on three popularity
+      # lists, English words under .com, universities and US government bodies (tools/established.py).
+      # A pivot on a page hash, a title or a favicon matches everybody who runs the same software: it
+      # brought in winner.com, ecowas.int, a Chilean university and the New Jersey homeland security
+      # office. If the entry is right anyway, tools/established.allow takes it, with the reason.
+      - name: No literal malware trail is an established site
+        working-directory: maltrail
+        run: |
+          for pile in malware malicious; do
+            python3 sensor/tools/check_trails.py --path "../trails/$pile" --kinds literal \
+              --canaries ../trails/tools/established.csv.zip \
+              --allow-file tests/canaries-allow.txt --allow-file ../trails/tools/established.allow
+          done
+
       # One label below a top-1,000 domain. The literal step above only fires when a trail IS a
       # ranked name, so `ssls.microsoft.com`, `*.mcas.ms` and `email.189.cn` all passed it - most of
       # the 2026-11 clean-up was this shape. Platforms whose subdomains belong to customers

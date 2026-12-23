@@ -143,6 +143,10 @@ invent a new threat class by accident.
 - **No canary matches** — no trail may match a name that must never be flagged. This is the check
   that sees regex trails; a popularity-list intersection cannot, because a pattern is never *equal*
   to a domain.
+- **No established site**: a name on three popularity lists, an English word under `.com`, a
+  university or a US government body does not get in as malware. The list is
+  `tools/established.csv.zip` and `tools/established.py` rebuilds it. An entry that is right anyway
+  goes into `tools/established.allow` with the reason.
 - **It assembles** — the same code the publisher runs.
 
 A trail here becomes an alert on somebody else's network at three in the morning. `com.cn` was
@@ -159,6 +163,11 @@ Open a pull request. An indicator needs:
 3. **Specificity.** A shared platform's apex (`azurewebsites.net`), a public suffix, or a CDN edge
    address flags every tenant on it.
 4. **The right file** — an existing family file if one fits, rather than a new one.
+5. **More than a shared look.** A page hash, a title, a banner or a favicon matches everybody who
+   runs the same software. Pivots like that brought in thousands of schools, shops and hosting
+   customers. Take a name from one only if something else speaks against it too: a fresh
+   registration, a lure in the name, a sample that talks to it. A real site that was hacked goes in
+   as a full URL.
 
 The gate will tell you if an entry can never match or hits a canary. It cannot tell you whether the
 indicator is *correct*; that is what the reference is for.

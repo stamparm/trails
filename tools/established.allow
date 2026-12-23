@@ -1,0 +1,15 @@
+# Trails that ARE on the established list (tools/established.py) and are right anyway.
+#
+# One name per line, the reason after '#'. Before adding a line ask whether the trail is actually
+# wrong: a real site that was hacked once belongs here as a full URL, not as the whole name.
+
+cloudflare.vc                    # imitates Cloudflare, not theirs
+crackingx.com                    # cracking forum, listed as such in bad_service
+effectivegatecpm.com             # redirects of a pop-under ad network, listed on purpose
+f95zone.to.it                    # imitates f95zone.to
+fdske.com                        # Emerging Threats, ZPHP injects
+hrous.top                        # PlayPraetor download host
+markedoneofthe.com               # FlutterShell C2, the traffic is victims
+profitablecpmratenetwork.com     # redirects of a pop-under ad network, listed on purpose
+qrptnfjltch.com                  # fake app download redirects
+shrinkearn.com                   # paid link shortener of the crack sites, listed on purpose
