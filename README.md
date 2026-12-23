@@ -147,6 +147,8 @@ invent a new threat class by accident.
   university or a US government body does not get in as malware. The list is
   `tools/established.csv.zip` and `tools/established.py` rebuilds it. An entry that is right anyway
   goes into `tools/established.allow` with the reason.
+- **No IP address without a port** in `malware/` and `malicious/`. An address changes hands within
+  weeks, `IP:port` stays useful for years. Sinkholes are the exception.
 - **It assembles** — the same code the publisher runs.
 
 A trail here becomes an alert on somebody else's network at three in the morning. `com.cn` was

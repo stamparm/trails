@@ -1,0 +1,25 @@
+# Addresses without a port that were here before tools/check_bare_ip.py (2026-12-23). Take them out over time, do not add.
+malware/apt_ta428.txt 5.39.253.206
+malware/apt_unc6691-1.txt 185.45.195.187
+malware/apt_unc6691-1.txt 38.190.254.79
+malware/apt_unc6691.txt 151.245.104.179
+malware/apt_unc6691.txt 43.103.5.166
+malware/apt_unc6691.txt 43.110.83.200
+malware/apt_unc6691.txt 43.135.167.226
+malware/apt_unc6691.txt 67.215.247.183
+malware/bot_mikrotik.txt 146.19.216.125
+malware/bot_mikrotik.txt 153.75.81.220
+malware/bot_mikrotik.txt 172.104.114.238
+malware/bot_mikrotik.txt 178.62.124.12
+malware/bot_mikrotik.txt 187.15.135.119
+malware/bot_mikrotik.txt 212.11.29.24
+malware/bot_mikrotik.txt 45.178.181.158
+malware/bot_mikrotik.txt 45.61.177.224
+malware/bot_mikrotik.txt 45.61.177.238
+malware/bot_mikrotik.txt 45.61.177.240
+malware/bot_mikrotik.txt 45.61.177.251
+malware/bot_mikrotik.txt 45.61.177.253
+malware/bot_mikrotik.txt 45.61.182.220
+malware/bot_mikrotik.txt 45.61.182.247
+malware/solarrat.txt 5.231.61.68
+malicious/ek_clearfake.txt 69.57.163.151

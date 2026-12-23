@@ -39,6 +39,12 @@ jobs:
         working-directory: trails
         run: python3 tools/check_whitespace.py
 
+      # An address without a port is worth something for weeks, then it flags its next tenant. 54,844
+      # old ones went on 2026-12-23, and an import from vendor reports brought 125 back the same day.
+      - name: No new address without a port
+        working-directory: trails
+        run: python3 tools/check_bare_ip.py
+
       - name: Check out the engine (for the checker and its rules)
         uses: actions/checkout@v5
         with:
