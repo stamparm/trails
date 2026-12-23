@@ -1364,13 +1364,7 @@ erp.home-vip.xyz
 home-vip.xyz
 itemkxczfph.home-vip.xyz
 lqvfecrehlcgwuleoglx.home-vip.xyz
-mythic.blog
-mythic.fr
-mythic.run
-new.bemythic.com
 opnhqgjjgfl.home-vip.xyz
-queilani.com
-ss.vet.sapphire.net
 thissubdomainshouldnotexist.home-vip.xyz
 
 # Reference: https://www.virustotal.com/gui/ip-address/192.210.140.35/community
@@ -2210,8 +2204,6 @@ johndoe.social
 officesupport.us.com
 pidgey.evilc0rp.xyz
 supportgoogle.duckdns.org
-tiendanube-docs.chazki.com
-tiendanube.chazki.com
 
 # Reference: https://app.validin.com/detail?find=8fda9d86d62e7121dc00bcd1ae63b077&type=hash&ref_id=0ffe9cdc6a5#tab=host_pairs
 
@@ -2368,15 +2360,12 @@ weaveworkforce.oktosign.net-v2-status.net
 
 1.54.41.34.bc.googleusercontent.com
 165-22-250-3.cprapid.com
-2019-mytutoring.inspirationeducation.co.nz
 29604-47823.bacloud.info
 2tf.us
 62-11-43-167.dialup.tiscali.it
 80-79-4-177.hosted-by-worldstream.net
 api.holadigital.agency
-bitubi.co.id
 c-73-213-108-128.hsd1.dc.comcast.net
-cpanel.bitubi.co.id
 ec2-34-216-3-35.us-west-2.compute.amazonaws.com
 full-cup.com
 holadigital.agency
