@@ -8984,3 +8984,14 @@ crypto-insider.top
 hdfdsi84j3h.top
 manulfie.click
 neswnsssn.click
+
+# Reference: https://www.infoblox.com/blog/threat-intelligence/inside-keitaro-abuse-a-persistent-stream-of-ai-driven-investment-scams/
+# Reference: https://github.com/infobloxopen/threat-intelligence/blob/main/indicators/csv/keitaro_abuse_20260331.csv
+
+juxysij.hkjhsuies.com.es
+ryptosell.shop
+scyphoserippleepidosite.com
+sunpetalra.com
+swim39.ru
+tds11111.com
+tonamlchecks.com

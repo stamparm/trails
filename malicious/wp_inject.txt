@@ -8747,3 +8747,13 @@ wpopupmakerr.com
 
 /wp-imcludes/
 /wp_comment_spammer.py
+
+# Reference: https://www.infoblox.com/blog/threat-intelligence/detour-dog-dns-malware-powers-strela-stealer-campaigns
+# Reference: https://github.com/infobloxopen/threat-intelligence/blob/main/indicators/csv/detour_dog_20250930_iocs.csv
+
+betelgeuserigel.com
+cdn-routing.com
+dns-routing.com
+flow-distributor.com
+knowableuniverse.com
+msgdetox.com
