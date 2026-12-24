@@ -49,7 +49,7 @@ jobs:
       # finds honeypots. 29,900 such trails went on 2026-12-24, some fired on everybody who watched a torrent.
       - name: No public servers and no honeypots
         working-directory: trails
-        run: python3 tools/check_noise.py
+        run: python3 tools/check_noise.py --live
 
       - name: Check out the engine (for the checker and its rules)
         uses: actions/checkout@v5

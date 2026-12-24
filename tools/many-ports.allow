@@ -1,4 +1,4 @@
-# Addresses that may have over 30 ports under one reference in tools/check_noise.py.
+# What tools/check_noise.py lets through. The first part may have over 30 ports under one reference.
 # Each one was looked at on 2026-12-24. They stay because the ports are a real range, a tunnel service
 # (ngrok, playit.gg), a proxy list, named in a report, or because nothing says they are wrong.
 # What does not belong here: a home connection that "answers" on every port a scanner tries.
@@ -54,3 +54,34 @@ malware/redline.txt 89.39.107.226
 malware/remcos.txt 182.23.2.163
 malware/remcos.txt 211.159.223.14
 malware/xworm.txt 147.185.221.30
+
+# On a torrent port (6881, 51413) and here before the check: named in reports or malware configs, mostly Qakbot.
+malicious/deimos_c2.txt 132.226.174.200
+malware/cobaltstrike-2.txt 92.118.112.156
+malware/cybergaterat.txt 109.90.222.209
+malware/nanocore.txt 2.103.213.31
+malware/netsupport.txt 18.132.213.43
+malware/netsupport.txt 43.218.233.122
+malware/njrat-1.txt 147.185.221.25
+malware/nworm.txt 46.219.111.226
+malware/qakbot.txt 103.123.225.38
+malware/qakbot.txt 103.143.8.71
+malware/qakbot.txt 112.222.83.147
+malware/qakbot.txt 116.240.153.7
+malware/qakbot.txt 123.201.44.86
+malware/qakbot.txt 123.3.240.16
+malware/qakbot.txt 160.177.47.116
+malware/qakbot.txt 196.221.15.34
+malware/qakbot.txt 220.77.183.218
+malware/qakbot.txt 24.231.209.2
+malware/qakbot.txt 65.100.174.110
+malware/qakbot.txt 71.13.93.154
+malware/qakbot.txt 72.204.242.138
+malware/qakbot.txt 84.216.198.124
+malware/qakbot.txt 84.216.198.201
+malware/qakbot.txt 84.219.213.130
+malware/qakbot.txt 90.74.16.2
+malware/qakbot.txt 90.74.16.202
+malware/qakbot.txt 90.74.16.3
+malware/remcos.txt 188.190.9.32
+malware/remcos.txt 93.123.109.154

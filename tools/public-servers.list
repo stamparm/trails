@@ -7,6 +7,12 @@
 67.215.246.10       router.bittorrent.com
 82.221.103.244      router.utorrent.com
 185.157.221.247     dht.libtorrent.org
+dht.transmissionbt.com      Transmission
+router.bittorrent.com       BitTorrent
+router.utorrent.com         uTorrent
+dht.libtorrent.org          libtorrent: qBittorrent, Deluge
+dht.aelitis.com             Vuze
+router.bitcomet.com         BitComet
 130.239.18.158      bttracker.acc.umu.se, bttracker.debian.org
 130.239.18.159      the same, earlier
 93.158.213.92       tracker.opentrackr.org

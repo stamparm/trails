@@ -151,7 +151,8 @@ invent a new threat class by accident.
   weeks, `IP:port` stays useful for years. Sinkholes are the exception.
 - **No public servers and no honeypots.** A sandbox report lists every address a sample talked to, also
   the public torrent and DNS servers it used like everybody else. An address with dozens of open ports is a
-  honeypot. `tools/check_noise.py` refuses both.
+  honeypot. `tools/check_noise.py` refuses both, and asks about the usual torrent ports 6881 and 51413. If the trail
+  is right anyway, add `file address` to `tools/many-ports.allow`.
 - **It assembles** — the same code the publisher runs.
 
 A trail here becomes an alert on somebody else's network at three in the morning. `com.cn` was
