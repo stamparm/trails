@@ -149,6 +149,9 @@ invent a new threat class by accident.
   goes into `tools/established.allow` with the reason.
 - **No IP address without a port** in `malware/` and `malicious/`. An address changes hands within
   weeks, `IP:port` stays useful for years. Sinkholes are the exception.
+- **No public servers and no honeypots.** A sandbox report lists every address a sample talked to, also
+  the public torrent and DNS servers it used like everybody else. An address with dozens of open ports is a
+  honeypot. `tools/check_noise.py` refuses both.
 - **It assembles** — the same code the publisher runs.
 
 A trail here becomes an alert on somebody else's network at three in the morning. `com.cn` was

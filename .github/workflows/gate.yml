@@ -45,6 +45,12 @@ jobs:
         working-directory: trails
         run: python3 tools/check_bare_ip.py
 
+      # A sandbox also writes down the public torrent and DNS servers a sample used, and a search for a banner
+      # finds honeypots. 29,900 such trails went on 2026-12-24, some fired on everybody who watched a torrent.
+      - name: No public servers and no honeypots
+        working-directory: trails
+        run: python3 tools/check_noise.py
+
       - name: Check out the engine (for the checker and its rules)
         uses: actions/checkout@v5
         with:
