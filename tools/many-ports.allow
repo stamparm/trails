@@ -1,4 +1,7 @@
-# Addresses with over 30 ports under one reference, here before tools/check_noise.py (2026-12-24).
+# Addresses that may have over 30 ports under one reference in tools/check_noise.py.
+# Each one was looked at on 2026-12-24. They stay because the ports are a real range, a tunnel service
+# (ngrok, playit.gg), a proxy list, named in a report, or because nothing says they are wrong.
+# What does not belong here: a home connection that "answers" on every port a scanner tries.
 malicious/bad_proxy.txt 45.74.31.22
 malicious/bad_proxy.txt 45.74.31.23
 malicious/bad_proxy.txt 45.74.31.25
@@ -30,10 +33,7 @@ malware/android_residentbat.txt 91.192.102.69
 malware/android_residentbat.txt 91.228.152.4
 malware/android_residentbat.txt 91.240.87.211
 malware/asyncrat.txt 198.154.99.162
-malware/asyncrat.txt 201.14.19.106
-malware/asyncrat.txt 78.191.248.116
 malware/asyncrat.txt 90.62.249.133
-malware/dcrat.txt 154.248.27.182
 malware/fynloski.txt 173.64.116.145
 malware/megacortex.txt 185.202.174.64
 malware/njrat-1.txt 18.157.68.73
@@ -50,33 +50,7 @@ malware/njrat-1.txt 3.127.138.57
 malware/njrat-1.txt 3.127.59.75
 malware/njrat-1.txt 52.28.112.211
 malware/njrat-1.txt 52.28.247.255
-malware/quasarrat.txt 102.117.113.205
-malware/quasarrat.txt 105.156.224.14
-malware/quasarrat.txt 105.158.173.211
-malware/quasarrat.txt 139.64.37.72
-malware/quasarrat.txt 143.92.163.215
-malware/quasarrat.txt 160.178.210.175
-malware/quasarrat.txt 160.178.214.144
-malware/quasarrat.txt 160.178.56.90
-malware/quasarrat.txt 176.241.64.239
-malware/quasarrat.txt 176.40.9.245
-malware/quasarrat.txt 196.206.67.187
-malware/quasarrat.txt 196.64.212.113
-malware/quasarrat.txt 196.64.215.136
-malware/quasarrat.txt 197.225.107.178
-malware/quasarrat.txt 197.225.117.157
-malware/quasarrat.txt 31.166.106.12
-malware/quasarrat.txt 41.143.171.44
-malware/quasarrat.txt 41.143.197.85
-malware/quasarrat.txt 41.143.200.243
-malware/quasarrat.txt 41.143.203.137
-malware/quasarrat.txt 41.143.206.243
-malware/quasarrat.txt 41.143.207.121
-malware/quasarrat.txt 41.143.213.119
-malware/quasarrat.txt 86.124.24.8
-malware/quasarrat.txt 86.124.25.57
 malware/redline.txt 89.39.107.226
 malware/remcos.txt 182.23.2.163
 malware/remcos.txt 211.159.223.14
-malware/xtrat.txt 37.106.47.57
 malware/xworm.txt 147.185.221.30
