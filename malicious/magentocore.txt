@@ -19850,6 +19850,10 @@ newrefcl.com
 cdn.loweclick.com
 cdn.newrefcl.com
 
+# Reference: https://www.virustotal.com/gui/ip-address/172.67.212.54/relations
+
+cdnjquery.net
+
 # Generic
 
 /assets/lfg.js
