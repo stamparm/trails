@@ -19851,8 +19851,14 @@ cdn.loweclick.com
 cdn.newrefcl.com
 
 # Reference: https://www.virustotal.com/gui/ip-address/172.67.212.54/relations
+# BANNER_0_HASH-HOST=4f58b4ef8e658ff30ebc8c2faaa8198d
 
+cdn-static.ink
 cdnjquery.net
+cdnjs.ink
+cdnjs.shop
+jquerycloud.ink
+jsdeliver.site
 
 # Generic
 
