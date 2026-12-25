@@ -24423,3 +24423,7 @@ syslab.sbs
 wincache.sbs
 wininit.sbs
 winsys.sbs
+
+# Reference: https://github.com/hagezi/dns-blocklists/issues/13026
+
+data-statistic.com
