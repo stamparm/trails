@@ -10851,6 +10851,13 @@ drvdb9rcebidk.cloudfront.net
 
 /babka.js
 
+# Reference: https://x.com/smica83/status/2136828922985591185
+# Reference: https://www.virustotal.com/gui/file/774c5d1464dfe566a48642f477a142d4b5bb3165f9ad3018ec551c3247b4e7e3/detection
+
+/bnZc3d88/pathogenesiscitizenship.ps1
+/bnZc3d88/
+/pathogenesiscitizenship.ps1
+
 # Generic
 
 /5c0ca79.php
