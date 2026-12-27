@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/stamparm/maltrail"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stamparm/maltrail/master/docs/logo-dark.png"><img src="https://raw.githubusercontent.com/stamparm/maltrail/master/docs/logo.png" alt="Maltrail" width="360"></picture></a>
+</p>
+
 # Maltrail Trails
 
 Maltrail Trails is the static detection content for [Maltrail](https://github.com/stamparm/maltrail):
