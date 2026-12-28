@@ -10885,6 +10885,11 @@ drvdb9rcebidk.cloudfront.net
 /gul_d4t_28/
 /openingdistrict.ps1
 
+# Reference: https://x.com/suyog41/status/2137488646211305983
+# Reference: https://www.virustotal.com/gui/file/fa4f33953059b82cf62fa9e95577b1d29b0681c1ab3f926c4bd973a2ed81a5cb/detection
+
+/api/loader/status
+
 # Generic
 
 /5c0ca79.php
