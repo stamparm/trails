@@ -27,6 +27,11 @@ on:
   schedule:
     - cron: '17 1,7,13,19 * * *'
   workflow_dispatch:
+    inputs:
+      purge:
+        description: 'More than 5% of the trails were removed on purpose'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -145,6 +150,21 @@ jobs:
             exit 1
           fi
           echo "[i] $domains malware domains"
+
+      # The floors above let a release through that lost 900,000 trails. Nobody removes that many without knowing it, so
+      # more than 5% less than the last release needs a run by hand that says so.
+      - name: Refuse to publish far less than the last time
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ROWS: ${{ steps.assemble.outputs.rows }}
+          PURGE: ${{ inputs.purge }}
+        run: |
+          before=$(gh release view --repo "$GITHUB_REPOSITORY" --json body --jq .body | sed -n 's/^ *\([0-9]\{1,\}\) trails, sha256.*/\1/p' | head -1)
+          echo "[i] ${before:-an unknown number of} trails in the last release, $ROWS now"
+          if [ -n "$before" ] && [ "$PURGE" != "true" ] && [ "$ROWS" -lt $((before * 95 / 100)) ]; then
+            echo "[!] more than 5% are gone. If that is on purpose, run this by hand with 'purge'"
+            exit 1
+          fi
 
       # Nothing to do when the content has not moved since the last publish. This is what keeps a
       # 4x/day schedule from making 4 releases a day on a quiet weekend.
