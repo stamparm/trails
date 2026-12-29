@@ -147,7 +147,7 @@ invent a new threat class by accident.
 - **No canary matches** — no trail may match a name that must never be flagged. This is the check
   that sees regex trails; a popularity-list intersection cannot, because a pattern is never *equal*
   to a domain.
-- **No established site**: a name on three popularity lists, an English word under `.com`, a
+- **No established site**: a name on three popularity lists that was there a year ago too, an English word under `.com`, a
   university or a US government body does not get in as malware. The list is
   `tools/established.csv.zip` and `tools/established.py` rebuilds it. An entry that is right anyway
   goes into `tools/established.allow` with the reason.

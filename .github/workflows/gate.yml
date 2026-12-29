@@ -129,7 +129,8 @@ jobs:
           for pile in malware malicious; do
             python3 sensor/tools/check_trails.py --path "../trails/$pile" --kinds literal \
               --canaries ../trails/tools/established.csv.zip \
-              --allow-file tests/canaries-allow.txt --allow-file ../trails/tools/established.allow
+              --allow-file tests/canaries-allow.txt --allow-file ../trails/tools/established.allow \
+              || { echo "::error::A known site is listed as malware. If the name above is really malicious, do not comment it out: add it with the reason to tools/established.allow"; exit 1; }
           done
 
       # One label below a top-1,000 domain. The literal step above only fires when a trail IS a
