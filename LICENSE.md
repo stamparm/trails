@@ -1,6 +1,6 @@
 # Maltrail Trails Community Data License 1.0
 
-Copyright (c) 2026-present Mikhail Kasimov and Miroslav Stampar.
+Copyright (c) 2026-present Miroslav Stampar.
 
 ## Plain-language summary
 
