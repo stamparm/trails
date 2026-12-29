@@ -11,6 +11,8 @@ report that names one domain had grown to 25,349. So:
 * in malware/apt_*.txt, one reference with such a rule may have LIMIT names. Being APT is a claim about
   who is behind it, and a page cannot tell that. tools/lookalikes.allow has the groups that were checked,
   with the number they may have
+* without such a rule the domains are counted, not the names: a thousand names on one domain of the attacker
+  are fine, 25,000 casinos under one tweet are not
 """
 
 import glob
@@ -30,21 +32,29 @@ def listed(name):
 
 
 def groups(lines):
-    """(line number, first reference, rules, number of names) for each reference of a file"""
-    start, reference, rules, names = 1, "", [], 0
+    """(line number, first reference, rules, names) for each reference of a file"""
+    start, reference, rules, names = 1, "", [], []
     for number, line in enumerate(lines, 1):
         line = line.strip()
         if line.startswith("# Reference:"):
             if names:
                 yield start, reference, rules, names
-                reference, rules, names = "", [], 0
+                reference, rules, names = "", [], []
             if not reference:
                 start, reference = number, line.split(":", 1)[1].split("#")[0].strip()
         elif RULE.match(line):
             rules.append(RULE.match(line).groups())
         elif line and not line.startswith("#"):
-            names += 1
+            names.append(line)
     yield start, reference, rules, names
+
+
+def size_of(rules, names):
+    """Names when they were found by their looks, otherwise domains (addresses and paths do not count)"""
+    if rules:
+        return len(names)
+    hosts = [_.split("://")[-1].split("/")[0].split(":")[0] for _ in names]
+    return len(set(".".join(_.split(".")[-2:]) for _ in hosts if re.search(r"\.[a-z][a-z0-9-]*$", _)))
 
 
 def check(path, lines, stock, allowed):
@@ -53,8 +63,9 @@ def check(path, lines, stock, allowed):
         for _, value in rules:
             if value.lower() in stock:
                 yield "%s:%d  %s is the page or icon of %s, everybody who uses it has it" % (path, start, value, stock[value.lower()])
-        if rules and names > max(LIMIT, allowed.get((path, reference), 0)) and os.path.basename(path).startswith("apt_"):
-            yield "%s:%d  %d names under %s, found by how a page looks. Keep those the report names" % (path, start, names, reference)
+        size = size_of(rules, names)
+        if size > max(LIMIT, allowed.get((path, reference), 0)) and os.path.basename(path).startswith("apt_"):
+            yield "%s:%d  %d %s under %s. No report ties so many to a group: keep those it names" % (path, start, size, "names found by how a page looks" if rules else "domains", reference)
 
 
 def main():
@@ -73,6 +84,8 @@ def main():
 
 if __name__ == "__main__":
     assert list(check("malware/apt_x.txt", ["# Reference: r", "# TITLE-HOST=a"] + ["a"] * (LIMIT + 1), {}, {}))
-    assert not list(check("malware/apt_x.txt", ["# Reference: r"] + ["a"] * (LIMIT + 1), {}, {}))
+    assert not list(check("malware/apt_x.txt", ["# Reference: r"] + ["%d.a.ru" % _ for _ in range(LIMIT + 1)], {}, {}))
+    assert not list(check("malware/apt_x.txt", ["# Reference: r"] + ["1.2.3.4:%d" % _ for _ in range(LIMIT + 1)], {}, {}))
+    assert list(check("malware/apt_x.txt", ["# Reference: r"] + ["a%d.cc" % _ for _ in range(LIMIT + 1)], {}, {}))
     assert list(check("malware/x.txt", ["# Reference: r", "# FAVICON_HASH-HOST=AA"], {"aa": "x"}, {}))
     sys.exit(main())

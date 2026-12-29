@@ -1,23 +1,46 @@
-# Groups over the limit that were looked at on 2026-12-29: file, first reference, how many names it may have.
-# They are pages of the attack itself (a fake NAVER login, an exploit console). They may shrink, not grow.
+# Groups over the limit that were looked at on 2026-12-29: file, first reference, how many it may have. That is
+# names when they were found by how a page looks, otherwise domains. They may shrink, not grow.
+malware/apt_23.txt https://www.symantec.com/blogs/expert-perspectives/ongoing-android-malware-campaign-targets-palestinians-part-1 243
 malware/apt_bluenoroff.txt https://x.com/TMJ0x/status/2014582284125421571 202
-malware/apt_kimsuky.txt https://app.validin.com/detail?find=34be99c7e4dfe06ce03b91cddb103a2d&type=hash 208
+malware/apt_charmingkitten.txt https://www.clearskysec.com/charmingkitten/ 289
+malware/apt_dnspionage.txt https://github.com/ti-research-io/ti/blob/main/ioc_extender/ET_DNS_Query_for_DNSpionage.json 413
+malware/apt_duke.txt https://x.com/blackorbird/status/1849713901807518125 300
+malware/apt_gamaredon.txt https://github.com/eset/malware-ioc/tree/master/gamaredon 512
+malware/apt_gamaredon.txt https://twitter.com/TippedMyCows/status/1296494110581415936 781
+malware/apt_kimsuky.txt https://www.virustotal.com/gui/ip-address/208.73.209.42/relations 990
+malware/apt_kimsuky.txt https://www.virustotal.com/gui/ip-address/108.62.12.95/relations 308
+malware/apt_kimsuky.txt https://www.virustotal.com/gui/ip-address/27.255.81.118/relations 465
+malware/apt_kimsuky.txt https://app.validin.com/detail?find=210.92.18.161&type=ip4&ref_id=fed3f04f9c8 262
+malware/apt_kimsuky.txt https://app.validin.com/detail?find=34be99c7e4dfe06ce03b91cddb103a2d&type=hash 217
+malware/apt_kimsuky.txt https://medium.com/@meeswicky1100/dprk-unc3782-d66329e5c071 1270
 malware/apt_kimsuky.txt https://x.com/Ghostyak/status/2023969122300948647 270
 malware/apt_kimsuky.txt https://x.com/skocherhan/status/2047382182000312798 6514
 malware/apt_lazarus.txt https://x.com/L0Psec/status/2020850377801781319 287
 malware/apt_lazarus.txt https://x.com/Malwarehunterr/status/2119391752167768424 350
+malware/apt_menupass.txt https://github.com/janhenrikdotcom/iocs/blob/master/APT10/cloud-hopper-indicators-of-compromise-v3.pdf 286
+malware/apt_mercenaryamanda.txt https://citizenlab.ca/2020/06/dark-basin-uncovering-a-massive-hack-for-hire-operation/ 462
+malware/apt_pegasus.txt https://twitter.com/AmnestyTech/status/1416810917216538629 1431
+malware/apt_predator.txt https://github.com/mvt-project/mvt-indicators/tree/main/intellexa_predator 209
 malware/apt_sidewinder.txt https://x.com/AndreGironda/status/1981785066515968447 236
+malware/apt_silentlynx.txt https://app.validin.com/detail?find=Accessible%20Neats&type=raw&ref_id=ea4a621b30a 212
+malware/apt_sofacy.txt https://www.tr1adx.net/intel/public/TIB-00001_IOC_Domain.txt 333
+malware/apt_sofacy.txt https://threatconnect.com/finding-nemohost-fancy-bear-infrastructure/ 216
 malware/apt_transparenttribe.txt https://x.com/Malwarehunterr/status/2073465217888223424 398
 malware/apt_unc6353.txt https://x.com/JustWantToQ1/status/2112087902167404863 1106
 malware/apt_unc6353.txt https://x.com/malwrhunterteam/status/2112307135849644477 271
 malware/apt_unc6353.txt https://x.com/urlyzeio/status/2119083531766788436 1281
+malware/apt_unc6353.txt https://x.com/Malwarehunterr/status/2137262509056999890 249
 malware/apt_unc6353.txt https://x.com/masaomi346/status/2127296046019838431 1560
 malware/apt_unc6353.txt https://x.com/navneetr4j/status/2130384712002838677 1200
 malware/apt_unc6353.txt https://x.com/Malwarehunterr/status/2134924412092899647 527
 malware/apt_unc6353.txt https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html 1183
+malware/apt_unc6353.txt https://x.com/Malwarehunterr/status/2136216983649780106 367
 malware/apt_unc6691-1.txt https://github.com/hagezi/dns-blocklists/issues/9323 1345
 malware/apt_unc6691-1.txt https://x.com/LandscapeThreat/status/2122444062427136078 242
 malware/apt_unc6691-1.txt https://x.com/Malwarehunterr/status/2123496243624399304 554
+malware/apt_unc6691-1.txt https://x.com/KirkDerpca/status/2125932764369191129 451
 malware/apt_unc6691-1.txt https://x.com/dancho_danchev/status/2134337796139548672 491
 malware/apt_unc6691-1.txt https://x.com/masaomi346/status/2136338236259860777 1396
 malware/apt_unc6691.txt https://cloud.google.com/blog/topics/threat-intelligence/coruna-powerful-ios-exploit-kit 1177
+malware/apt_unc6691.txt https://www.validin.com/blog/aye_coruna_ios_exploit_kit_c2/ 531
+malware/apt_variston.txt https://securitylab.amnesty.org/latest/2023/03/new-android-hacking-campaign-linked-to-mercenary-spyware-company/ 2156
