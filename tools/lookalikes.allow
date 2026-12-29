@@ -1,28 +1,22 @@
-# Groups that were over the limit on 2026-12-29, when tools/check_lookalikes.py started: file, first reference,
-# how many names it may have. Most are pages of the attack itself (a fake NAVER login, an exploit console),
-# but nobody went through them one by one yet. They may shrink, not grow. Seven others were cut that day.
+# Groups over the limit that were looked at on 2026-12-29: file, first reference, how many names it may have.
+# They are pages of the attack itself (a fake NAVER login, an exploit console). They may shrink, not grow.
 malware/apt_bluenoroff.txt https://x.com/TMJ0x/status/2014582284125421571 202
 malware/apt_kimsuky.txt https://app.validin.com/detail?find=34be99c7e4dfe06ce03b91cddb103a2d&type=hash 208
-malware/apt_kimsuky.txt https://x.com/Ghostyak/status/2023969122300948647 273
+malware/apt_kimsuky.txt https://x.com/Ghostyak/status/2023969122300948647 270
 malware/apt_kimsuky.txt https://x.com/skocherhan/status/2047382182000312798 6514
-malware/apt_kimsuky.txt https://x.com/byrne_emmy12099/status/2095491868712935884 305
-malware/apt_lazarus.txt https://x.com/L0Psec/status/2020850377801781319 319
-malware/apt_lazarus.txt https://x.com/Malwarehunterr/status/2119391752167768424 354
-malware/apt_rainbowhyena.txt https://securelist.ru/head-mare-phantomheart-and-phantomproxylite/114753/ 670
-malware/apt_sidewinder.txt https://x.com/AndreGironda/status/1981785066515968447 237
+malware/apt_lazarus.txt https://x.com/L0Psec/status/2020850377801781319 287
+malware/apt_lazarus.txt https://x.com/Malwarehunterr/status/2119391752167768424 350
+malware/apt_sidewinder.txt https://x.com/AndreGironda/status/1981785066515968447 236
 malware/apt_transparenttribe.txt https://x.com/Malwarehunterr/status/2073465217888223424 398
-malware/apt_unc5976.txt https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia 206
 malware/apt_unc6353.txt https://x.com/JustWantToQ1/status/2112087902167404863 1106
-malware/apt_unc6353.txt https://x.com/malwrhunterteam/status/2112307135849644477 273
+malware/apt_unc6353.txt https://x.com/malwrhunterteam/status/2112307135849644477 271
 malware/apt_unc6353.txt https://x.com/urlyzeio/status/2119083531766788436 1281
 malware/apt_unc6353.txt https://x.com/masaomi346/status/2127296046019838431 1560
 malware/apt_unc6353.txt https://x.com/navneetr4j/status/2130384712002838677 1200
-malware/apt_unc6353.txt https://x.com/500mk500/status/2127795923937857967 1693
-malware/apt_unc6353.txt https://x.com/Malwarehunterr/status/2134924412092899647 945
+malware/apt_unc6353.txt https://x.com/Malwarehunterr/status/2134924412092899647 527
 malware/apt_unc6353.txt https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html 1183
-malware/apt_unc6691-1.txt https://x.com/C2HuntersLabs/status/2109667980749807704 691
 malware/apt_unc6691-1.txt https://github.com/hagezi/dns-blocklists/issues/9323 1345
-malware/apt_unc6691-1.txt https://x.com/LandscapeThreat/status/2122444062427136078 1253
+malware/apt_unc6691-1.txt https://x.com/LandscapeThreat/status/2122444062427136078 242
 malware/apt_unc6691-1.txt https://x.com/Malwarehunterr/status/2123496243624399304 554
 malware/apt_unc6691-1.txt https://x.com/dancho_danchev/status/2134337796139548672 491
 malware/apt_unc6691-1.txt https://x.com/masaomi346/status/2136338236259860777 1396
