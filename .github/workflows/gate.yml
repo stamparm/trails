@@ -70,7 +70,7 @@ jobs:
       #
       # --strict: the warnings fail too. Each one is a class removed by hand in 2026-11 (hosts-file
       # pastes, link-local and IPv4-mapped IPv6, a sandbox's search domain glued onto a name, a
-      # university's own RMM server in bad_rmmtool) and the pile was at zero when this was turned on.
+      # university's own RMM server in rmm_tool) and the pile was at zero when this was turned on.
       - name: Trails are reachable on the wire
         working-directory: maltrail
         run: python3 sensor/tools/check_trails.py --path ../trails --strict
