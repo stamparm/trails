@@ -151,6 +151,10 @@ invent a new threat class by accident.
   university or a US government body does not get in as malware. The list is
   `tools/established.csv.zip` and `tools/established.py` rebuilds it. An entry that is right anyway
   goes into `tools/established.allow` with the reason.
+- **Nothing listed only for its looks**: an icon, a page hash or a title finds everybody who uses the
+  same template. In `apt_*.txt` a reference with such a rule may have 200 names, and what comes with
+  free software (`tools/stock-pages.list`) is never a reason. List what the report names.
+  `tools/lookalikes.allow` has the exceptions.
 - **No IP address without a port** in `malware/` and `malicious/`. An address changes hands within
   weeks, `IP:port` stays useful for years. Sinkholes are the exception.
 - **No public servers and no honeypots.** A sandbox report lists every address a sample talked to, also
