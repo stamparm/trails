@@ -7,10 +7,6 @@ malicious/artexai.txt	# Reference: https://app.validin.com/detail?type=raw&find=
 malicious/bad_service.txt	# Reference: https://app.validin.com/axon?find=194.87.45.87	244
 malicious/bad_service.txt	# Reference: https://app.validin.com/axon?type=dom&limit=10000&find=ns1.kak-prigotovit-spagetti.ru (# NS_FOR record)	766
 malicious/bad_service.txt	# Reference: https://app.validin.com/detail?find=46.173.214.120&type=ip4&ref_id=b8692d418e4#tab=resolutions (# 2025-03-10)	476
-malicious/browser_locker.txt	# Reference: https://app.validin.com/axon?type=ip&limit=1000000&find=157.230.4.182	4269
-malicious/browser_locker.txt	# Reference: https://www.virustotal.com/gui/ip-address/137.184.55.77/relations	7161
-malicious/browser_locker.txt	# Reference: https://www.virustotal.com/gui/ip-address/159.223.153.123/relations	6261
-malicious/browser_locker.txt	# Reference: https://www.virustotal.com/gui/ip-address/54.37.5.34/relations	5701
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=5c636c5e11d7b8b7ec876664072a7cdb	97
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=62da52515cbc013164709491340e56f2	109
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=6cda8c93af38468bf26fdaf6d84531d9	704
@@ -140,42 +136,13 @@ malware/android_ermac.txt	# Reference: https://www.virustotal.com/gui/ip-address
 malware/android_exobot.txt	# Reference: https://www.virustotal.com/gui/file/0a8570bcc1c6414854477c2ac0acfeb10ea6a613e610da3c6c9b2f7af0614fe6/detection	527
 malware/android_fakeapp.txt	# CLASS_0_HASH-HOST=da0c939dd5e95e5dab3cfd7851460518	472
 malware/android_fakeapp.txt	# FAVICON_HASH-HOST=cfcd2c30f4cbe6201c0d8e6fff79c033	144
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=0f2f12cddfc0fec0566feb450e1cfaf4&type=hash&ref_id=c947e927004#tab=host_pairs (# 2024-12-17)	1843
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=1a5d9167f8a932f5a3e706ed1c9a1aa6&type=hash#tab=host_pairs (# 2024-11-30)	97
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=1a5d9167f8a932f5a3e706ed1c9a1aa6&type=hash&ref_id=1db11f34e86#tab=host_pairs	683
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=263d07521e056900b9167158436c3b9f&type=hash&ref_id=8e9e9206767#tab=host_pairs (# 2025-06-21)	1447
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=345ae0595d076d3db5f44b89f84ee092&type=hash#tab=host_pairs (# 2024-11-30)	485
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=345ae0595d076d3db5f44b89f84ee092&type=hash&ref_id=2bda486bcf3#tab=host_pairs	10730
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=76018acf9d93ea582519e639a75a357b&type=hash&ref_id=4fa3b5b0c49#tab=host_pairs	450
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=94a0dfef754a0c6e1f5cf4098fd0d348&type=hash&ref_id=f64b107f20d#tab=host_pairs (# 2025-05-24)	4817
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Fortune%20Tiger%20%20PG%20-%20Apps%20no%20Google%20Play&type=raw&ref_id=73482db5562#tab=host_pairs_v2	275
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Game%20Almora%20Darkosen%20RPG&type=raw&ref_id=75a9026c3ee#tab=host_pairs	87
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Game%20Dungeon%20Ward%3A%20Souls%20%26%20Dragons&type=raw&ref_id=75a9026c3ee#tab=host_pairs	278
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Game%20Port%20City%3A%20Ship%20Simulator&type=raw&ref_id=9fbec0e68ce#tab=host_pairs (# 2025-01-01)	1032
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Game%20Transport%20Tycoon%20Empire%3A%20City&type=raw#tab=host_pairs (# 2025-01-01)	148
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Game%20Transport%20Tycoon%20Empire%3A%20City&type=raw&ref_id=c72290c516c#tab=host_pairs	422
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Gates%20of%20Olympus&type=raw&ref_id=0c8f7b9912e#tab=host_pairs	157
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Sweet%20Bonanza&type=raw&ref_id=324bfafcc66#tab=host_pairs	805
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash#tab=host_pairs (# 2024-11-09)	88
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash#tab=host_pairs (# 2024-11-22)	358
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash#tab=host_pairs (# 2024-11-30)	143
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash#tab=host_pairs (# 2026-01-25)	185
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash&ref_id=cb4c119c544#tab=host_pairs	1284
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=c0ca17c6487f6d0b5b27d0965745b496&type=hash&ref_id=3c1e8cb878c#tab=host_pairs (# 2025-05-29)	2975
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=db18899b712a0c1d8ea3576c347f919c&type=hash&ref_id=1db11f34e86#tab=host_pairs	122
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=f0e9447efecff13c5112566a4e0609a7&type=hash#tab=host_pairs (# 2025-01-01)	336
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=f74521210ff04fad61dd7f17040372b6&type=hash#tab=host_pairs (# 2024-11-30)	139
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=f74521210ff04fad61dd7f17040372b6&type=hash#tab=host_pairs (# 2025-01-01)	136
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?first_seen=2024-10-10&type=hash&find=a217f758efdfff14053678dbe58fa4d0 (# 2024-10-24)	256
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=345ae0595d076d3db5f44b89f84ee092 (# 2025-01-01)	274
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=345ae0595d076d3db5f44b89f84ee092#tab=host_pairs (# 2024-11-21)	1519
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=345ae0595d076d3db5f44b89f84ee092#tab=host_pairs (# 2024-11-23)	172
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=3e0086dbcc5e7108b7b3678fe2a0739f (# 2025-01-01)	510
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=c010b9a773abe620632ce81b7db7659c#tab=host_pairs	66
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=c0d9c3845e1653e809c4d6868823d1a0#tab=host_pairs	347
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=c1ab84115bfec3c61d826554fa79495f#tab=host_pairs	311
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=c1ab84115bfec3c61d826554fa79495f#tab=host_pairs (# 2024-11-23)	86
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=raw&find=Game+Speedy+Wind#tab=host_pairs	322
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=raw&find=Plinko+Casino#tab=host_pairs	82
 malware/android_fakeapp.txt	# Reference: https://pastebin.com/raw/s3bdsxmi	609
 malware/android_fakeapp.txt	# Reference: https://search.censys.io/search/report?resource=hosts&q=services.http.response.html_tags%3D%22%3Ctitle%3EBajaj4D*%3C%2Ftitle%3E%22&virtual_hosts=INCLUDE&field=services.http.request.uri&num_buckets=1000	409
@@ -316,7 +283,6 @@ malware/fakeapp.txt	# HEADER_HASH-HOST=e5805b7da0a18bfc2810	1827
 malware/fakeapp.txt	# HEADER_HASH-HOST=e5c07c5914b6ed3ec014	163
 malware/fakeapp.txt	# HEADER_HASH-HOST=e5c29a35c4d7fa7b6e1c	168
 malware/fakeapp.txt	# HEADER_HASH-HOST=e780671f2d31c073745f	63
-malware/fakeapp.txt	# HEADER_HASH-HOST=e7a1e21e8701058d4aea	4586
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Asite_name%22%3A%3A%22DS4Windows%22&type=raw&ref_id=a206c2e5ff4#tab=host_pairs (# 2025-12-30)	173
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Atitle%22%3A%3A%22Google%20Chrome%20%E2%80%93%20Download%20the%20fast%2C%20secure%20browser%20from%20Google%22&type=raw&ref_id=cad9f5c1fe6#tab=host_pairs_v2	90
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Atitle%22%3A%3A%22Telegram%20%E2%80%93%20a%20new%20era%20of%20messaging%22&type=raw&ref_id=39e43115fb4#tab=host_pairs (# 2025-01-28)	576
@@ -326,12 +292,9 @@ malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%E6%B5%8F%E
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=2f1ee844e0d71ac221d0bcfd2dccb854&type=hash&ref_id=8322d6bf3c1#tab=host_pairs (# 2026-02-05)	127
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=8c51d0c0e8978f1c87918c4e5c9e958422c13715&type=hash&ref_id=43b66b0ca7f#tab=host_pairs (# 2026-07-17)	818
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=Olymp%20Loader&type=raw&ref_id=1fedd3b0dc3#tab=host_pairs (# 2025-06-12)	603
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=TON%20SPIN&type=raw&ref_id=dbbf242ace7#tab=host_pairs_v2	996
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=Update%20Chrome#tab=host_pairs (# 2025-12-12)	1724
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=Your%20Archive%20Is%20Ready&type=raw&ref_id=d31b1bb7d76#tab=host_pairs (# 2026-02-11)	627
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=bootstrapframework.zip&type=dom&ref_id=34098972860#tab=host_pairs (# 2024-12-11)	113
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=e3b076af9e16668cb8c9f1dc0926102d&type=hash&ref_id=3bd308a8c1e#tab=host_pairs (# 2025-12-13)	971
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=ece012cc000708a44f02&type=hash&ref_id=c1872e75aca#tab=host_pairs (# 2025-06-11)	4219
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=f448bdef6cc111097eed46f0fbd76702&type=hash&ref_id=90041e8c703#tab=host_pairs (# 2025-07-15)	112
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?type=dom&find=bootstrapframework.zip#tab=host_pairs (# 2024-12-21)	199
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?type=dom&find=securefilelink.info#tab=host_pairs (# JS_LINKS-HOST variable)	73
