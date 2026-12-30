@@ -46,7 +46,6 @@ kgscrew.com
 
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2023-10-27-v10450/1073
 
-cubicalwave.com
 defeatdiseasewithdata.com
 
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2023-10-30-v10452/1080
@@ -110,7 +109,6 @@ ratingsentry.com
 
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2024-01-02-v10497/1255
 
-jennifergalvin.com
 jesusanaya.com
 plannedtomatoes.com
 
@@ -182,10 +180,6 @@ aiifolrida.com
 amarod.com
 auburnartwalk.com
 
-# Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2024-02-22-v10538/1399
-
-machineryideas.com
-
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2024-03-04-v10544/1431
 
 briefscala.com
@@ -194,7 +188,6 @@ briefscala.com
 
 7commbeta.com
 ausgov.pro
-edulokam.com
 ezshipsy.com
 worldofmantas.com
 
@@ -226,7 +219,6 @@ fairfurryfriends.com
 # Reference: https://threatfox.abuse.ch/browse/tag/SmartApeSG/ (# 2024-04-11)
 
 ads-quantum.com
-advanceddataenterprise.com
 ahryssa.com
 aljannatquranteach.com
 arquivisticalocal.com
@@ -236,14 +228,12 @@ bigcuda.com
 briefscala.com
 digestlivepro.com
 discovus.com
-edulokam.com
 emonteiroadm.com
 ezshipsy.com
 fairfurryfriends.com
 gitkonus.com
 infineitsolutions.com
 jsluna.com
-machineryideas.com
 mtlaikins.com
 worldofmantas.com
 
@@ -405,7 +395,6 @@ denaumtz.com
 dfwreds.com
 dinets.best
 elbied.com
-elvesofiax.com
 eternosrelojeria.com
 faseries.com
 feckwear.com
@@ -421,14 +410,11 @@ hippieblissprovising.com
 icarusairlines.com
 jaipurstylo.com
 jimissupercool.com
-jurassicworldtheexhibition.com
 k1gkl25as.top
-kingofdolomites.com
 lindarealtytulum.com
 loloalexander.com
 lucabet68.online
 mamajekisrecording.com
-mansaentertainment.com
 marcborowy.com
 myclubpicks.com
 newmarketofficecleaning.com
@@ -730,10 +716,6 @@ vicrin.com
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2024-11-07-v10737/2120
 
 compugest.com
-
-# Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2024-11-11-v10739/2129
-
-fdske.com
 
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2024-11-12-v10740/2133
 
@@ -1198,7 +1180,6 @@ sagearcade.top
 savannalexicon.com
 secondscarlet.top
 sedgeoriel.co
-selcukpeker.com
 silvercourier.top
 silverfolio.top
 silverlandscape.top

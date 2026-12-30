@@ -28,7 +28,7 @@ NAME = re.compile(r"^(?:[a-z0-9_-]+\.)+[a-z][a-z0-9-]+$")
 SECOND = set("co com org net gov edu ac go or me ltd web gob my biz sch ne gen nom info in".split())
 # an entry somebody commented out, in the middle of a batch: "# example.con  (no such TLD)"
 RETIRED = re.compile(r"^#\s*[^\s=]+\.[^\s=]+\s*(\(.*|#.*)?$")
-LIMIT, GROWTH, SAMPLE, ENOUGH, MAX_OLD, YEARS = 200, 1.25, 40, 20, 0.1, 5
+LIMIT, GROWTH, SAMPLE, ENOUGH, MAX_OLD, YEARS = 60, 1.25, 40, 20, 0.1, 5
 
 
 def owned(name):
