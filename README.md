@@ -158,7 +158,7 @@ invent a new threat class by accident.
   domains under one reference, whatever brought them there.
 - **No IP address without a port** in `malware/` and `malicious/`. An address changes hands within
   weeks, `IP:port` stays useful for years. Sinkholes are the exception.
-- A search by one trait (page hash, icon, title) brings honest sites along. When such a batch has more than 200 names,
+- **No big batch full of old sites.** A search by one trait (page hash, icon, title) brings honest sites along. When such a batch has more than 200 names,
   `tools/check_big_batches.py` looks up 40 of them and refuses it when more than one in ten was registered five or more
   years ago. Take those out, or run it with `--update` when they are right, for example hacked sites from a report.
 - **No public servers and no honeypots.** A sandbox report lists every address a sample talked to, also

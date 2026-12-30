@@ -26,6 +26,8 @@ LIST = os.path.join(ROOT, "tools", "big-batches.list")
 TRAIT = re.compile(r"validin|_hash|favicon|title|jarm|ja3|sha1|yara|banner|body", re.I)
 NAME = re.compile(r"^(?:[a-z0-9_-]+\.)+[a-z][a-z0-9-]+$")
 SECOND = set("co com org net gov edu ac go or me ltd web gob my biz sch ne gen nom info in".split())
+# an entry somebody commented out, in the middle of a batch: "# example.con  (no such TLD)"
+RETIRED = re.compile(r"^#\s*[^\s=]+\.[^\s=]+\s*(\(.*|#.*)?$")
 LIMIT, GROWTH, SAMPLE, ENOUGH, MAX_OLD, YEARS = 200, 1.25, 40, 20, 0.1, 5
 
 
@@ -40,6 +42,8 @@ def batches(lines):
     comment, names, after = [], set(), False
     for line in list(lines) + ["#"]:
         line = line.strip()
+        if after and RETIRED.match(line):
+            continue
         if line.startswith("#"):
             if after:
                 if TRAIT.search(" ".join(comment)):
@@ -97,7 +101,7 @@ def old(known, today):
 def main():
     today = datetime.date.today().year
     assert old([("a.com", 0), ("b.com", today), ("c.com", 2001)], today) == ["c.com (2001)"]
-    assert [len(_[1]) for _ in batches(["# Reference: https://a.b/c", "x.com", "# TITLE-HOST=y", "www.y.com", "a.z.com", "q.co.uk"])] == [2]
+    assert [len(_[1]) for _ in batches(["# Reference: https://a.b/c", "x.com", "# TITLE-HOST=y", "www.y.com", "# z.con  (no such TLD)", "a.z.com", "q.co.uk"])] == [2]
 
     sizes = {}
     for path in sorted(glob.glob(os.path.join(ROOT, "mal*", "*.txt"))):

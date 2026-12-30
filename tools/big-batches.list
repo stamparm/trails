@@ -7,7 +7,7 @@ malicious/bad_service.txt	# Reference: https://app.validin.com/axon?type=dom&lim
 malicious/bad_service.txt	# Reference: https://app.validin.com/detail?find=46.173.214.120&type=ip4&ref_id=b8692d418e4#tab=resolutions (# 2025-03-10)	476
 malicious/browser_locker.txt	# Reference: https://app.validin.com/axon?type=ip&limit=1000000&find=157.230.4.182	4269
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=6cda8c93af38468bf26fdaf6d84531d9	709
-malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=c2161e7eb5ea41e04479db3f300327b3	232
+malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=c2161e7eb5ea41e04479db3f300327b3	1357
 malicious/ek_clearfake-1.txt	# BODY_SHA1-HOST=c99a8e5524d3543ddc22eac6d22c08ce8678b9e2	271
 malicious/ek_clearfake-1.txt	# BODY_SHA1-HOST=d6bd5a8d31c8849cb3901553a88f392341394994	1449
 malicious/ek_clearfake-1.txt	# FAVICON_HASH-HOST=ce0e2ba36fd5fa09bf9dab106ae0bf6f	300
@@ -16,13 +16,13 @@ malicious/ek_clearfake-1.txt	# HEADER_HASH-HOST=ecc0a60ac77539ad7d88	263
 malicious/ek_clearfake-1.txt	# META-HOST=:::"author":"LipoVive"	295
 malicious/ek_clearfake-1.txt	# Reference: https://app.validin.com/detail?find=%2Fvalidate-nohuman.php%3Fredirect%3D%2F&type=raw#tab=host_pairs (# 2026-06-22)	349
 malicious/ek_clearfake-1.txt	# SSDEEP-HOST=3:qTkIDZxQXbZ6iF4:qTjxO965	2894
-malicious/ek_clearfake-1.txt	# TITLE-IP=ACR Proxy	373
+malicious/ek_clearfake-1.txt	# TITLE-IP=ACR Proxy	1901
 malicious/ek_clearfake.txt	# BANNER_0_HASH-HOST=2305cfd3c32b09bfe06c7ad2f90d44b1	1970
 malicious/ek_clearfake.txt	# BANNER_0_HASH-HOST=e315d6ad1e2c4d68dcc7fe74f7af3755	364
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=013af06a5926bc3a067f561f1a92a89e	1971
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=dd0be7d2331c7bc3d50e45d8e66690fb	1833
 malicious/ek_clearfake.txt	# FAVICON_HASH-HOST=e7ffe9c659d8c729e12e20dfe05509be	672
-malicious/ek_clearfake.txt	# HEADER_HASH-HOST=e4e083a118adbb676141	643
+malicious/ek_clearfake.txt	# HEADER_HASH-HOST=e4e083a118adbb676141	6739
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=090cd31ea891a2d6dec790789ed0ef07&type=hash&ref_id=88de2115b96#tab=host_pairs (# 2025-04-05)	563
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=Checking%20if%20you%20are%20human&type=raw&ref_id=49eabc7a845#tab=host_pairs (# 2025-07-08)	930
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=c739a08cb824e067118973124c788690&type=hash&ref_id=95734e6183d#tab=host_pairs (# 2025-09-01)	350
@@ -65,7 +65,7 @@ malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Gam
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Game%20Transport%20Tycoon%20Empire%3A%20City&type=raw&ref_id=c72290c516c#tab=host_pairs	422
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Sweet%20Bonanza&type=raw&ref_id=324bfafcc66#tab=host_pairs	805
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash#tab=host_pairs (# 2024-11-22)	358
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash&ref_id=cb4c119c544#tab=host_pairs	506
+malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=a217f758efdfff14053678dbe58fa4d0&type=hash&ref_id=cb4c119c544#tab=host_pairs	1284
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=c0ca17c6487f6d0b5b27d0965745b496&type=hash&ref_id=3c1e8cb878c#tab=host_pairs (# 2025-05-29)	2975
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=f0e9447efecff13c5112566a4e0609a7&type=hash#tab=host_pairs (# 2025-01-01)	336
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?first_seen=2024-10-10&type=hash&find=a217f758efdfff14053678dbe58fa4d0 (# 2024-10-24)	256
@@ -86,8 +86,9 @@ malware/android_mellat.txt	# Reference: https://app.validin.com/detail?find=ngji
 malware/android_playpraetor.txt	# Reference: https://app.validin.com/detail?find=45.114.127.156&type=ip4&ref_id=9a9f7f94892#tab=resolutions (# 2025-08-14)	732
 malware/android_redhook.txt	# HEADER_HASH-HOST=f430fdc880884e9e4341	343
 malware/android_roamingmantis.txt	# BANNER_0_HASH-HOST=306d0876b60a78a7ef6fa578e4a934b0	212
+malware/android_roamingmantis.txt	# BANNER_0_HASH-HOST=5b4b5616472dbc958b8fe26ca9e501d6	363
 malware/android_roamingmantis.txt	# BODY_SHA1-HOST=13756ff5b03ad3aac27417cdfd83ef72464b9e3e	262
-malware/android_roamingmantis.txt	# CLASS_0_HASH-HOST=1073f1c0f4cc64cb10beaf0af3802045	250
+malware/android_roamingmantis.txt	# CLASS_0_HASH-HOST=1073f1c0f4cc64cb10beaf0af3802045	4425
 malware/android_roamingmantis.txt	# Reference: https://app.validin.com/axon?source=DNS&type=ip&find=91.204.226.224	397
 malware/apt_duke.txt	# Reference: https://cert.gov.ua/article/6281076 (# UAC-0215)	298
 malware/apt_kimsuky.txt	# BANNER_0_HASH-HOST=0ebb1c2a717f4619b5135f47a9590c4f	243
@@ -106,12 +107,14 @@ malware/apt_unc6691-1.txt	# TITLE-HOST/IP=CoinDesk: Bitcoin, Ethereum, XRP, Cryp
 malware/apt_unc6691-1.txt	# TITLE-HOST/IP=Murmur · AI Companion	848
 malware/apt_unc6691-1.txt	# TITLE-HOST/IP=美团外卖	883
 malware/apt_unc6691-1.txt	# TITLE-HOST=Sinkholed by Censys	230
+malware/apt_unc6691.txt	# FAVICON_HASH-HOST=4d4ea05a6b9277db76bb0c38e694e836	1130
 malware/apt_unc6691.txt	# Reference: https://www.validin.com/blog/aye_coruna_ios_exploit_kit_c2/	525
 malware/asyncrat.txt	# TITLE-HOST=Leadership Event HTML5 Bootstrap v5 Template	1278
 malware/banload.txt	# HEADER_HASH-HOST=eda94576d4980fd558c0	261
 malware/banload.txt	# TITLE-HOST=Home - Estação City SP	283
 malware/cobaltstrike-2.txt	# BANNER_0_HASH-HOST=fbeef149b044883d7dddf15bfb503853	522
 malware/dcrat.txt	# FAVICON_HASH-HOST=d571a338701f201fb59bc2f07c3c20eb	265
+malware/dcrat.txt	# TITLE-HOST/IP=कर दंड सूचना - भारत सरकार	613
 malware/ducktail.txt	# Reference: https://app.validin.com/detail?find=dac60d5b64dc7f8c2f5f148cb80b16b5&type=hash&ref_id=af683a96c1e#tab=host_pairs	305
 malware/eternidade.txt	# BODY_SHA1-HOST=d7990d4a905eceabc43ad02178be366c0e4b5d42	456
 malware/fakeapp.txt	# BANNER_0_HASH-HOST=23854271885951dea59547562c80f056	822
@@ -144,7 +147,7 @@ malware/generic_stealer.txt	# Reference: https://www.virustotal.com/gui/file/a73
 malware/gh0strat.txt	# SERVER-HOST=Web_Asp/1.0	216
 malware/grmsk.txt	# Reference: https://app.validin.com/detail?find=6e80e6deef7f571ac5588dcbc9d2d9ae&type=hash#tab=host_pairs (# 2025-07-22)	298
 malware/hacked_npmrepos.txt	# BANNER_0_HASH-HOST=c6ceb41ec343db8bb6fc0a8634139a39	290
-malware/interlock-1.txt	# BANNER_0_HASH-HOST=cec16abf4886e9672b4438092d6f19a7	87590
+malware/interlock-1.txt	# BANNER_0_HASH-HOST=cec16abf4886e9672b4438092d6f19a7	100675
 malware/interlock-1.txt	# CLASS_0_HASH-HOST=1459fabb6d9b8f743cb5a4403a3fe6a2	236
 malware/interlock-2.txt	# BANNER_0_HASH-HOST=5c502150576ea63de881d38c0f125979	9683
 malware/interlock-2.txt	# HEADER_HASH-HOST=e68064a31f68061d378d	83395
@@ -165,6 +168,7 @@ malware/osx_atomic.txt	# BODY_SHA1-HOST=343f99eb087e0e4945f42c9df28ab4d2bed9c330
 malware/osx_atomic.txt	# CLASS_0_HASH-HOST=20ee0f8c13ee2b7899fd15466bcbc2b6	294
 malware/osx_atomic.txt	# FAVICON-HOST/IP=86d9c64e5faa853d12c208201843c41a	286
 malware/osx_atomic.txt	# FAVICON_HASH-HOST=d6e745171cfac6e2c662c147e4ed88ce	1743
+malware/osx_atomic.txt	# HOST-FAVICON_HASH=15de7ba168951fbe6ff133a1d5306c69	433
 malware/osx_atomic.txt	# TITLE-HOST/IP=Amnesia Panel — Login	4584
 malware/osx_atomic.txt	# TITLE-HOST= Global | eSports and Gaming Community	1420
 malware/osx_atomic.txt	# TITLE-HOST=Reset for macOS — via bash	773
