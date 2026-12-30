@@ -1,5 +1,4 @@
 # Big batches that were looked at, with their size: file, trait, names. Written by check_big_batches.py --update
-malicious/adaptix_c2.txt	# Reference: https://app.validin.com/detail?find=7c6372580a9e78e8caff7ba50ef859aa&type=hash#tab=host_pairs (# 2025-08-08)	176
 malicious/adaptix_c2.txt	# Reference: https://app.validin.com/detail?find=7c6372580a9e78e8caff7ba50ef859aa&type=hash&ref_id=9f05271ed4b#tab=host_pairs (# 2025-05-22)	119
 malicious/android_hiddad.txt	# Reference: https://otx.alienvault.com/pulse/678edb663f0180eab237beba	3963
 malicious/artexai.txt	# Note: AI gateways (AIClient2API, Sub2API, Gemini2API) are ordinary software, their hosts do not belong here	682
@@ -9,20 +8,15 @@ malicious/bad_service.txt	# Reference: https://app.validin.com/axon?type=dom&lim
 malicious/bad_service.txt	# Reference: https://app.validin.com/detail?find=46.173.214.120&type=ip4&ref_id=b8692d418e4#tab=resolutions (# 2025-03-10)	476
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=5c636c5e11d7b8b7ec876664072a7cdb	97
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=62da52515cbc013164709491340e56f2	109
-malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=6cda8c93af38468bf26fdaf6d84531d9	704
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=e42ebd7d624a210c78269fddcaea758f	110
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=ea4d1265d1cffb4b1ee4919cf8118d8b	61
 malicious/ek_clearfake-1.txt	# BODY_SHA1-HOST=c431f51578a5a1b835816eaeaec0a8cc913a6c17	151
-malicious/ek_clearfake-1.txt	# BODY_SHA1-HOST=c99a8e5524d3543ddc22eac6d22c08ce8678b9e2	271
 malicious/ek_clearfake-1.txt	# BODY_SHA1-HOST=d6bd5a8d31c8849cb3901553a88f392341394994	1449
 malicious/ek_clearfake-1.txt	# FAVICON_HASH-HOST=6018807017afead14417566f975ffdb4	142
 malicious/ek_clearfake-1.txt	# FAVICON_HASH-HOST=ce0e2ba36fd5fa09bf9dab106ae0bf6f	300
-malicious/ek_clearfake-1.txt	# HEADER_HASH-HOST=e5c0283a6818e241b985	204
-malicious/ek_clearfake-1.txt	# HEADER_HASH-HOST=ecc0a60ac77539ad7d88	263
 malicious/ek_clearfake-1.txt	# META-HOST=:::"author":"LipoVive"	295
 malicious/ek_clearfake-1.txt	# Reference: https://app.validin.com/detail?find=%2Fvalidate-nohuman.php%3Fredirect%3D%2F&type=raw#tab=host_pairs (# 2026-06-22)	349
 malicious/ek_clearfake-1.txt	# Reference: https://github.com/infobloxopen/threat-intelligence/blob/main/indicators/csv/one_gate_many_payloads_20261201_iocs.csv	1077
-malicious/ek_clearfake-1.txt	# SSDEEP-HOST=3:qTkIDZxQXbZ6iF4:qTjxO965	2894
 malicious/ek_clearfake-1.txt	# TITLE-HOST/IP=PRO KIT	172
 malicious/ek_clearfake-1.txt	# TITLE-HOST=Secure Check	77
 malicious/ek_clearfake-1.txt	# TITLE-HOST=Secure Document Viewer	77
@@ -31,9 +25,7 @@ malicious/ek_clearfake.txt	# BANNER_0_HASH-HOST=2305cfd3c32b09bfe06c7ad2f90d44b1
 malicious/ek_clearfake.txt	# BANNER_0_HASH-HOST=e315d6ad1e2c4d68dcc7fe74f7af3755	364
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=013af06a5926bc3a067f561f1a92a89e	1971
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=dd0be7d2331c7bc3d50e45d8e66690fb	1833
-malicious/ek_clearfake.txt	# FAVICON_HASH-HOST=e7ffe9c659d8c729e12e20dfe05509be	672
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=%2Fsign-in%3Fop_token%3DzXj81EgVvYXV0aCKyAQoUNlo3Mm9IT2QzNk5uN3prM3BpcmgSCWF1dGhvcml6ZRoaaHR0cHM6Ly9hZG1pbi5ib29raW5nLmNvbS8qOnsiYXV0aF9hdHRlbXB0X2lkIjoiYjEzZGNlMjQtMGM5OS00YjJlLThiOGUtNjI0NjllN2Y1ZGQ5In0yK1lHOEtPZGcwYXplS1N1OG5VZ25uQ3pSci1MYkt5TXFxaVNWanNsMjV4WnM6BFMyNTZCBGNvZGUqEzCSipujlK4nOgBCAFjd1NXosDI&type=raw&ref_id=d55b617ed02#tab=host_pairs (# 2025-05-26)	158
-malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=090cd31ea891a2d6dec790789ed0ef07&type=hash&ref_id=88de2115b96#tab=host_pairs (# 2025-04-05)	563
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=2f2c7035bc5cf5a38260544dc439b137&type=hash&ref_id=7c3a486caaa#tab=host_pairs (# 2025-06-28)	161
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=6018807017afead14417566f975ffdb4&type=hash#tab=host_pairs (# 2025-06-03)	121
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=6018807017afead14417566f975ffdb4&type=hash&ref_id=9eceab0b704#tab=host_pairs (# 2025-12-01)	184
@@ -85,8 +77,6 @@ malicious/havoc.txt	# Reference: https://app.validin.com/detail?type=hash&find=f
 malicious/keitaro_tds.txt	# Reference: https://gist.github.com/viriback/3055d43dce8567e2f4f83818acd4c96b	1056
 malicious/keitaro_tds.txt	# Reference: https://github.com/infobloxopen/threat-intelligence/pull/134/changes#diff-11fa6daaefa5efca114dc6312e1a6bcca68303ad4f906e63df1b50ca63a60ae9	2110
 malicious/magentocore.txt	# BANNER_0_HASH-HOST=3a784d3a0ce3a834d503a491bd8bc1b9	132
-malicious/magentocore.txt	# BANNER_0_HASH-HOST=820ce243cc37fb5931418f3f53408992	531
-malicious/magentocore.txt	# BANNER_0_HASH-HOST=b7580008e32aa5a44bff28035ebde748	327
 malicious/magentocore.txt	# BANNER_0_HASH-HOST=cd7be40625f97601692ae0f33b5c0960	124
 malicious/magentocore.txt	# HEADER_HASH-HOST=e5e17f5ccbbdb2cafc2c	210
 malicious/magentocore.txt	# HEADER_HASH-HOST=f530cb231ed3c8492c47	84
@@ -105,7 +95,6 @@ malicious/magentocore.txt	# Reference: https://www.virustotal.com/gui/ip-address
 malicious/mythic.txt	# Reference: https://app.validin.com/detail?type=hash&find=8fda9d86d62e7121dc00bcd1ae63b077#tab=host_pairs (# 2025-11-14)	94
 malicious/phishing.txt	# BANNER_0_HASH-HOST=920970c9aae5f4f3d72cd6375e26921f	1302
 malicious/phishing.txt	# Generic (throwaway names, registered from October 2025 on)	9423
-malicious/phishing.txt	# Reference: https://www.validin.com/blog/aye_coruna_ios_exploit_kit_c2/	4398
 malicious/phishing.txt	# Reference: https://x.com/500mk500/status/2127795923937857967	1127
 malicious/phishing.txt	# Reference: https://x.com/KirkDerpca/status/2125932764369191129	6398
 malicious/savvyseahorse_tds.txt	# Reference: https://pastebin.com/pza2BkRF	2124
@@ -118,22 +107,19 @@ malware/0ktapus.txt	# HEADER_HASH-HOST=e7a2a2bc0b429da02f78	69
 malware/agtabackuprat.txt	# CLASS_0_HASH-HOST=15c7a8cb16e6389ee679795bf7e15343	110
 malware/android_anubis.txt	# Reference: https://app.validin.com/detail?find=185.38.19.64%2F28&type=ip&ref_id=f9d7e4535b7#tab=resolutions (# 2025-06-16)	100
 malware/android_bankbot.txt	# CLASS_0_HASH-HOST=8adba32274f4f5fa586b4524abeb2995	65
-malware/android_bankbot.txt	# FAVICON_HASH-HOST=dc06a6ffba5b982adc69864ba096fe10	4736
 malware/android_bankbot.txt	# Reference: https://app.validin.com/detail?find=82.112.229.220&type=ip4&ref_id=af61b1d9735#tab=resolutions	62
 malware/android_bankbot.txt	# Reference: https://app.validin.com/detail?find=Card%20Offers&type=raw&ref_id=a3c36911e6c#tab=host_pairs (# 2025-09-06)	80
 malware/android_bankbot.txt	# TITLE-HOST/IP=STARK INDUSTRIES	61
 malware/android_bankbot.txt	# TITLE-HOST=Citizen Traffic Portal — Install Guide	106
 malware/android_bankbot.txt	# TITLE-HOST=Ministry of Road Transport and Highways	252
-malware/android_bankbot.txt	# TITLE-HOST=Play Service	1132
+malware/android_bankbot.txt	# TITLE-HOST=Play Service	149
 malware/android_craxrat.txt	# Reference: https://app.validin.com/detail?find=Verifica%C3%A7%C3%A3o%20de%20Acesso&type=raw&ref_id=40b2f5f4b2a#tab=host_pairs (# 2025-05-07)	78
 malware/android_ermac.txt	# Reference: https://app.validin.com/axon?source=DNS&type=ip&find=185.252.179.12	63
 malware/android_ermac.txt	# Reference: https://app.validin.com/detail?type=raw&find=HOOKBOT*#tab=host_pairs (# 2026-05-10)	62
 malware/android_ermac.txt	# Reference: https://www.virustotal.com/gui/file/0968f706d92da8fa371cf88aeb4ba60e44733035e3311c60f9d36addb1c9d5b3/detection	111
 malware/android_ermac.txt	# Reference: https://www.virustotal.com/gui/ip-address/79.110.48.33/relations	105
 malware/android_exobot.txt	# Reference: https://www.virustotal.com/gui/file/0a8570bcc1c6414854477c2ac0acfeb10ea6a613e610da3c6c9b2f7af0614fe6/detection	527
-malware/android_fakeapp.txt	# CLASS_0_HASH-HOST=da0c939dd5e95e5dab3cfd7851460518	472
 malware/android_fakeapp.txt	# FAVICON_HASH-HOST=cfcd2c30f4cbe6201c0d8e6fff79c033	144
-malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=263d07521e056900b9167158436c3b9f&type=hash&ref_id=8e9e9206767#tab=host_pairs (# 2025-06-21)	1447
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Fortune%20Tiger%20%20PG%20-%20Apps%20no%20Google%20Play&type=raw&ref_id=73482db5562#tab=host_pairs_v2	275
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=Game%20Almora%20Darkosen%20RPG&type=raw&ref_id=75a9026c3ee#tab=host_pairs	87
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?find=db18899b712a0c1d8ea3576c347f919c&type=hash&ref_id=1db11f34e86#tab=host_pairs	122
@@ -143,7 +129,7 @@ malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=has
 malware/android_fakeapp.txt	# Reference: https://app.validin.com/detail?type=raw&find=Plinko+Casino#tab=host_pairs	82
 malware/android_fakeapp.txt	# Reference: https://pastebin.com/raw/s3bdsxmi	609
 malware/android_fakeapp.txt	# Reference: https://search.censys.io/search/report?resource=hosts&q=services.http.response.html_tags%3D%22%3Ctitle%3EBajaj4D*%3C%2Ftitle%3E%22&virtual_hosts=INCLUDE&field=services.http.request.uri&num_buckets=1000	409
-malware/android_fakeapp.txt	# Reference: https://urlscan.io/search/#hash%3Aa5dd319785220705532b3cd3bd96bb2c86d4a66206df0b2b7c627d59c6706204	3086
+malware/android_fakeapp.txt	# Reference: https://urlscan.io/search/#hash%3Aa5dd319785220705532b3cd3bd96bb2c86d4a66206df0b2b7c627d59c6706204	1709
 malware/android_fakeapp.txt	# Reference: https://x.com/setThreatTitle/status/1921168962408124674	69
 malware/android_fakeapp.txt	# Reference: https://x.com/setThreatTitle/status/1932037262029541883	79
 malware/android_fakeapp.txt	# Reference: https://x.com/setThreatTitle/status/1938706189413495164	61
@@ -153,8 +139,6 @@ malware/android_flubot.txt	# Reference: https://www.virustotal.com/gui/file/4400
 malware/android_fvncbot.txt	# Reference: https://cert.pl/en/posts/2026/03/fvncbot-analysis/	1914
 malware/android_hydra.txt	# Reference: https://app.validin.com/axon?find=83.97.73.197&type=ip	99
 malware/android_hydra.txt	# Reference: https://app.validin.com/axon?source=DNS&type=ip&find=85.209.11.207	70
-malware/android_joker.txt	# BANNER_0_HASH-HOST=f4a365aed24128ca41c1753ce7bf6367	722
-malware/android_joker.txt	# Reference: https://www.virustotal.com/gui/file/1c4e9cb08a462c57874b1db3664ca78eec6fa38cb6bd84b76b6d5911df8fb3c6/detection	1192
 malware/android_kraken.txt	# TITLE-HOST/IP=Kraken 2.0 — Painel	77
 malware/android_mellat.txt	# Reference: https://app.validin.com/detail?find=adsmanagera310.gmail.com&type=dom&ref_id=b6cdea36943#tab=dns	1348
 malware/android_mellat.txt	# Reference: https://app.validin.com/detail?find=ngjit&type=raw&ref_id=d6665724686#tab=host_pairs_v2	1114
@@ -220,7 +204,6 @@ malware/apt_patchwork.txt	# Reference: https://www.virustotal.com/gui/file/abefd
 malware/apt_pegasus.txt	# Reference: https://github.com/AmnestyTech/investigations/blob/master/2021-07-18_nso/domains.txt	1436
 malware/apt_sandworm.txt	# TITLE-HOST=Check Network Status – React Demo	95
 malware/apt_sidewinder.txt	# CLASS_0_HASH-HOST=9217fc2c49816eefef1dfd6e0009c54b	110
-malware/apt_silentlynx.txt	# Reference: https://app.validin.com/detail?find=Accessible%20Neats&type=raw&ref_id=ea4a621b30a#tab=host_pairs (# 2025-01-24)	212
 malware/apt_transparenttribe.txt	# FAVICON_HASH-HOST=c874f30eea2fad469593f252d5bf67e4	128
 malware/apt_transparenttribe.txt	# Reference: https://app.validin.com/detail?find=8d46b0ef0d23f1d5c0c21f88d483dfaf&type=hash&ref_id=7142f328aed#tab=host_pairs (# 2025-09-18)	80
 malware/apt_transparenttribe.txt	# Reference: https://app.validin.com/lookalikes?limit=1000&lookback=90&depth=0&find=%2F%5Egov%5C.in%5C.%5Ba-z-_.%5D%2B%24%2F (# 2025-09-04)	106
@@ -228,24 +211,14 @@ malware/apt_transparenttribe.txt	# Reference: https://www.virustotal.com/gui/fil
 malware/apt_transparenttribe.txt	# TITLE-HOST/IP=Home | National Government Services Portal	69
 malware/apt_unc6353.txt	# 166.117.225.238:36887	110
 malware/apt_unc6353.txt	# CLASS_0_HASH-HOST=bc63eed70b3c03d30f005ce4f5425ebb	157
-malware/apt_unc6353.txt	# CLASS_0_HASH-HOST=bcaf3e8ec358f7ae08240ec4d7c55a9a	177
-malware/apt_unc6353.txt	# Reference: https://app.validin.com/detail?find=%E8%B4%A2%E7%A5%9EiOS%E6%BC%8F%E6%B4%9E%E5%90%8E%E5%8F%B0&type=raw&ref_id=7d609f4d35c#tab=host_responses (# 2026-12-01)	236
-malware/apt_unc6353.txt	# TITLE-HOST/IP=DarkSword Admin	188
-malware/apt_unc6353.txt	# TITLE-HOST/IP=PandaV8	559
-malware/apt_unc6353.txt	# TITLE-HOST/IP=weifile	587
-malware/apt_unc6353.txt	# TITLE-HOST/IP=雄鹰安卓远程管理	499
-malware/apt_unc6353.txt	# TITLE-HOST=w-h5	761
+malware/apt_unc6353.txt	# TITLE-HOST/IP=weifile	160
 malware/apt_unc6691-1.txt	# HEADER_HASH-HOST=e4c04d7ac82ec0214c35	144
-malware/apt_unc6691-1.txt	# SSDEEP-HOST=3:uNXADEWJ72GKYvv:uFAf7jnvv	476
-malware/apt_unc6691-1.txt	# TITLE-HOST/IP=CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data	538
-malware/apt_unc6691-1.txt	# TITLE-HOST/IP=Murmur · AI Companion	848
 malware/apt_unc6691-1.txt	# TITLE-HOST/IP=Rose Night - Live	112
-malware/apt_unc6691-1.txt	# TITLE-HOST/IP=美团外卖	883
+malware/apt_unc6691-1.txt	# TITLE-HOST/IP=美团外卖	338
 malware/apt_unc6691-1.txt	# TITLE-HOST/IP=能量租赁 - 24小时无人值守极速到账	130
-malware/apt_unc6691-1.txt	# TITLE-HOST=Sinkholed by Censys	230
 malware/apt_unc6691.txt	# BANNER_0_HASH-HOST=de58acde24724815c16519bce5e8d8d1	119
-malware/apt_unc6691.txt	# FAVICON_HASH-HOST=4d4ea05a6b9277db76bb0c38e694e836	1130
-malware/apt_unc6691.txt	# Reference: https://www.validin.com/blog/aye_coruna_ios_exploit_kit_c2/	525
+malware/apt_unc6691.txt	# FAVICON_HASH-HOST=4d4ea05a6b9277db76bb0c38e694e836	98
+malware/apt_unc6691.txt	# Reference: https://www.validin.com/blog/aye_coruna_ios_exploit_kit_c2/	307
 malware/apt_variston.txt	# Reference: https://github.com/AmnestyTech/investigations/tree/master/2023-03-29_android_campaign	2156
 malware/apxloader.txt	# BODY_SHA1-HOST=611666cc1e6a1b45acdc8237de55c7993a84b035	68
 malware/astaroth.txt	# Reference: https://app.validin.com/detail?type=hash&find=ef81e6c249be2da09d10#tab=host_pairs_v2 (# 2024-09-24)	135
@@ -269,43 +242,32 @@ malware/elf_ngioweb.txt	# Reference: https://data.netlab.360.com/feeds/dga/ngiow
 malware/elf_ngioweb.txt	# Reference: https://otx.alienvault.com/pulse/5faf065f8cf2c9c2308a90a0	2324
 malware/eternidade.txt	# BODY_SHA1-HOST=d7990d4a905eceabc43ad02178be366c0e4b5d42	456
 malware/fakeapp.txt	# BANNER_0_HASH-HOST=00cae875b38da15535add33615015b8e	136
-malware/fakeapp.txt	# BANNER_0_HASH-HOST=23854271885951dea59547562c80f056	810
 malware/fakeapp.txt	# BANNER_0_HASH-HOST=462d108c0e97e329f78f856df471762c	714
 malware/fakeapp.txt	# BANNER_0_HASH-HOST=9ff7320b04e8520ce82af6b20215dfb7	94
-malware/fakeapp.txt	# CERT_FINGERPRINT_SHA256-HOST=ec0a87632448f0f8ecfacae5ee977c39414858d1418c14858f4bebceb5a0eeac	280
 malware/fakeapp.txt	# CLASS_0_HASH-HOST=efcfd060d658705b6d8d7458f478661c	126
-malware/fakeapp.txt	# CLASS_0_HASH-HOST=f9042c7d13777c59c72a2aa42b133638	612
 malware/fakeapp.txt	# FAVICON_HASH-HOST=08ddb7038ee99b64e57a253924005fde	124
 malware/fakeapp.txt	# HEADER_HASH-HOST=e5805b7da0a18bfc2810	1827
 malware/fakeapp.txt	# HEADER_HASH-HOST=e5c07c5914b6ed3ec014	163
-malware/fakeapp.txt	# HEADER_HASH-HOST=e5c29a35c4d7fa7b6e1c	168
 malware/fakeapp.txt	# HEADER_HASH-HOST=e780671f2d31c073745f	63
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Asite_name%22%3A%3A%22DS4Windows%22&type=raw&ref_id=a206c2e5ff4#tab=host_pairs (# 2025-12-30)	173
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Atitle%22%3A%3A%22Google%20Chrome%20%E2%80%93%20Download%20the%20fast%2C%20secure%20browser%20from%20Google%22&type=raw&ref_id=cad9f5c1fe6#tab=host_pairs_v2	90
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Atitle%22%3A%3A%22Telegram%20%E2%80%93%20a%20new%20era%20of%20messaging%22&type=raw&ref_id=39e43115fb4#tab=host_pairs (# 2025-01-28)	576
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Atitle%22%3A%3A%22Telegram%20%E2%80%93%20a%20new%20era%20of%20messaging%22&type=raw&ref_id=6086b24727a#tab=host_pairs (# 2024-12-22)	481
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22twitter%3Adescription%22%3A%3A%22Telegram%20is%20a%20cloud-based%20mobile%20and%20desktop%20messaging%20app%20with%20a%20focus%20on%20security%20and%20speed.%22&type=raw&ref_id=ff174aac43f#tab=host_pairs (# 2025-01-07)	2385
+malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Atitle%22%3A%3A%22Telegram%20%E2%80%93%20a%20new%20era%20of%20messaging%22&type=raw&ref_id=39e43115fb4#tab=host_pairs (# 2025-01-28)	167
+malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22og%3Atitle%22%3A%3A%22Telegram%20%E2%80%93%20a%20new%20era%20of%20messaging%22&type=raw&ref_id=6086b24727a#tab=host_pairs (# 2024-12-22)	151
+malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%3A%3A%22twitter%3Adescription%22%3A%3A%22Telegram%20is%20a%20cloud-based%20mobile%20and%20desktop%20messaging%20app%20with%20a%20focus%20on%20security%20and%20speed.%22&type=raw&ref_id=ff174aac43f#tab=host_pairs (# 2025-01-07)	571
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=%E6%B5%8F%E8%A7%88%E5%99%A8&type=raw&ref_id=87798edb65a#tab=host_pairs (# 2025-05-10)	94
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=2f1ee844e0d71ac221d0bcfd2dccb854&type=hash&ref_id=8322d6bf3c1#tab=host_pairs (# 2026-02-05)	127
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=8c51d0c0e8978f1c87918c4e5c9e958422c13715&type=hash&ref_id=43b66b0ca7f#tab=host_pairs (# 2026-07-17)	818
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=Olymp%20Loader&type=raw&ref_id=1fedd3b0dc3#tab=host_pairs (# 2025-06-12)	603
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=Update%20Chrome#tab=host_pairs (# 2025-12-12)	1724
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=Your%20Archive%20Is%20Ready&type=raw&ref_id=d31b1bb7d76#tab=host_pairs (# 2026-02-11)	627
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=bootstrapframework.zip&type=dom&ref_id=34098972860#tab=host_pairs (# 2024-12-11)	113
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?find=f448bdef6cc111097eed46f0fbd76702&type=hash&ref_id=90041e8c703#tab=host_pairs (# 2025-07-15)	112
-malware/fakeapp.txt	# Reference: https://app.validin.com/detail?type=dom&find=bootstrapframework.zip#tab=host_pairs (# 2024-12-21)	199
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?type=dom&find=securefilelink.info#tab=host_pairs (# JS_LINKS-HOST variable)	73
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?type=hash&find=e36885cbaaf494301ff191f5862f2cb6#tab=host_pairs (# 2025-05-05)	86
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?type=raw&find=RapidShare+-+Fast+%26+Secure+File+Transfer+for+Free#tab=host_pairs_v2	330
 malware/fakeapp.txt	# Reference: https://app.validin.com/detail?type=raw&find=Your+File+is+Ready#tab=host_pairs (# 2025-07-15)	188
-malware/fakeapp.txt	# Reference: https://pilot.validin.com/detail?type=raw&find=Google+Chrome+*#tab=host_pairs (# 2026-09-26)	467
+malware/fakeapp.txt	# Reference: https://pilot.validin.com/detail?type=raw&find=Google+Chrome+*#tab=host_pairs (# 2026-09-26)	104
 malware/fakeapp.txt	# Reference: https://www.virustotal.com/gui/file/3f5072ea108be92213023d8025a032be3419dba7c8111356d1099972339ea69b/detection	104
 malware/fakeapp.txt	# Reference: https://www.virustotal.com/gui/file/e0c1db5358d4f0bc5cdeaa3def11e7970914e376d10320fd8f4f175d0b7e4a3c/detection	168
-malware/fakeapp.txt	# Reference: https://x.com/cyber_ra1/status/1874013891329745377	2412
-malware/fakeapp.txt	# SSDEEP-HOST/IP=3:bLBFF3e1YD3uJxn:pFk1Yzu/n	375
 malware/fakeapp.txt	# TITLE-HOST/IP=Complete Setup | Smart Blocker Required	168
-malware/fakeapp.txt	# TITLE-HOST/IP=DocuSign - Access Document	346
-malware/fakeapp.txt	# TITLE-HOST=Download App	154
 malware/fakeapp.txt	# TITLE-HOST=Google Meet	132
 malware/fakeapp.txt	# TITLE-HOST=Heaven Ads	106
 malware/fakeapp.txt	# TITLE-HOST=Join Meeting	90
@@ -313,21 +275,17 @@ malware/fakeapp.txt	# TITLE-HOST=Madgicx Plus - The SuperApp for Meta Advertiser
 malware/fakeapp.txt	# TITLE-HOST=Phishing Takedown Notice	970
 malware/fakeapp.txt	# TITLE-HOST=S A M P L E PAGER	135
 malware/fakeapp.txt	# TITLE-HOST=Secure Document Portal	73
-malware/fakeapp.txt	# TITLE-HOST=Telegram Messenger	349
+malware/fakeapp.txt	# TITLE-HOST=Telegram Messenger	138
 malware/fakeapp.txt	# TITLE-HOST=The United States Social Security Administration | SSA	112
-malware/fakeapp.txt	# TITLE-HOST=Verify You Are Human	146
-malware/fakeapp.txt	# TITLE-HOST=Welcome to UltaHost	927
 malware/fin7.txt	# BANNER_0_HASH-HOST=adc1466bbd4b258422b74f92c245cb0e	136
 malware/fin7.txt	# Reference: https://app.validin.com/detail?type=dom&find=installsppi.com#tab=host_pairs_v2	255
 malware/fin7.txt	# Reference: https://app.validin.com/detail?type=hash&find=a4161ee18a72e85440751fdc66cbc561#tab=host_pairs_v2	137
 malware/formbook.txt	# Reference: https://www.virustotal.com/gui/file/b4938bda6c1e18e3173f977c519924835c5223362b6f52b2bcb7ef8be071277e/detection	94
-malware/generic.txt	# BANNER_0_HASH-HOST=3590a681edb2a168ebed970ab283a4a30f566c2e	213
 malware/generic.txt	# Reference: https://app.validin.com/detail?find=WsgiDAV%20-%20Index%20of%20%2F%20&type=raw&ref_id=9be6e05f86e#tab=host_pairs (# 2026-02-23)	63
 malware/generic_stealer.txt	# Reference: https://www.virustotal.com/gui/file/a73e50c83e9e7f791af4130ff1295b876f7389e8da90a23dff57d60ce33e1819/detection	280
 malware/gh0strat.txt	# Reference: https://app.validin.com/detail?type=ip&find=38.55.144.167#tab=resolutions (# 2025-01-25)	158
 malware/gh0strat.txt	# Reference: https://github.com/PaloAltoNetworks/Unit42-Threat-Intelligence-Article-Information/blob/main/Full-list-of-domains-for-article-on-Gh0st-RAT-campaign.txt	2070
 malware/gh0strat.txt	# Reference: https://www.virustotal.com/gui/file/57f0888ec2f3eb3643c91761e5ca62fd9cad22ea3f029826c935e07ff3aa8344/detection	100
-malware/gh0strat.txt	# SERVER-HOST=Web_Asp/1.0	215
 malware/grmsk.txt	# Reference: https://app.validin.com/detail?find=6e80e6deef7f571ac5588dcbc9d2d9ae&type=hash#tab=host_pairs (# 2025-07-22)	298
 malware/guloader.txt	# Reference: https://www.virustotal.com/gui/ip-address/162.240.35.239/relations	3069
 malware/hacked_npmrepos.txt	# BANNER_0_HASH-HOST=c6ceb41ec343db8bb6fc0a8634139a39	290
@@ -369,19 +327,17 @@ malware/osx_atomic.txt	# BANNER_0_HASH-HOST=7ced615decd732620ed49d68addd19f9	124
 malware/osx_atomic.txt	# BANNER_0_HASH-HOST=7d43703662687f48626481c7798c2003	158
 malware/osx_atomic.txt	# BANNER_0_HASH-HOST=9f9235d3664794f4cd2e27bf7cf675b0	116
 malware/osx_atomic.txt	# BANNER_0_HASH-HOST=cd5c0f320d56d8c4099db365562e67de	194
-malware/osx_atomic.txt	# BODY_SHA1-HOST=343f99eb087e0e4945f42c9df28ab4d2bed9c330	416
-malware/osx_atomic.txt	# CLASS_0_HASH-HOST=20ee0f8c13ee2b7899fd15466bcbc2b6	294
-malware/osx_atomic.txt	# FAVICON-HOST/IP=86d9c64e5faa853d12c208201843c41a	286
+malware/osx_atomic.txt	# BODY_SHA1-HOST=343f99eb087e0e4945f42c9df28ab4d2bed9c330	249
+malware/osx_atomic.txt	# CLASS_0_HASH-HOST=20ee0f8c13ee2b7899fd15466bcbc2b6	224
+malware/osx_atomic.txt	# FAVICON-HOST/IP=86d9c64e5faa853d12c208201843c41a	252
 malware/osx_atomic.txt	# FAVICON_HASH-HOST=a7eda883652648ec8df1e5542b6bb404	66
 malware/osx_atomic.txt	# HEADER_HASH-HOST=f500a2389518f13abedc	92
-malware/osx_atomic.txt	# HOST-FAVICON_HASH=15de7ba168951fbe6ff133a1d5306c69	433
 malware/osx_atomic.txt	# TITLE-HOST/IP=Amnesia Panel — Login	2401
 malware/osx_atomic.txt	# TITLE-HOST=Reset for macOS — via bash	449
 malware/osx_atomic.txt	# TITLE-HOST=Вход — automaticmachine	135
 malware/osx_fluttershell.txt	# HEADER_HASH-HOST=e5e17864cf229ea25b47	894
 malware/osx_nova.txt	# BANNER_0_HASH-HOST=203a34527d68551e4c8d935e285eca11	62
-malware/osx_nova.txt	# TITLE-HOST=Pump fun x Padre | Official Partnership Program	3788
-malware/osx_phexiabot.txt	# BANNER_0_HASH-HOST=1428e72c8a89b01333f2ff03f09eee19	268
+malware/osx_nova.txt	# TITLE-HOST=Pump fun x Padre | Official Partnership Program	889
 malware/osx_phexiabot.txt	# BANNER_0_HASH-HOST=6d3492a1d4eecc3d72c3e50ef2512d81	63
 malware/osx_readerupdate.txt	# Reference: https://www.virustotal.com/gui/file/40a0e33481a83034a6ae92d22b3a0b9d3ac7e8101973edf236f2889415d66797/detection	284
 malware/osx_xcsset.txt	# FAVICON_HASH-HOST=4772669aa5af8af47568e01cb1445f8f	135
@@ -412,7 +368,6 @@ malware/tsundere.txt	# Reference: https://app.validin.com/detail?find=microsoft.
 malware/tsundere.txt	# Reference: https://www.virustotal.com/gui/file/56058b92ce87a8e6a46b1b9a71e2cd0b32325e6a54e26d6e500f3b0b0f05cc0b/detection	166
 malware/valleyrat.txt	# BANNER_0_HASH-HOST=c7ac4a68122bd7815d082cfbaa0fb36a	99
 malware/vidar.txt	# Reference: https://app.validin.com/detail?find=27.124.34.149&type=ip4&ref_id=26e76131b02#tab=resolutions	228
-malware/vidar.txt	# Reference: https://app.validin.com/detail?find=d19f9a166178a3865b959cc108068990&type=hash&ref_id=2c26c089669#tab=host_pairs (# 2024-12-17)	218
 malware/wincirrat.txt	# Reference: https://www.virustotal.com/gui/file/af968743c9627b4a4fa5dd6d44c9efb61dd45407a5b4844fd0b6c14b770616be/detection	66
 malware/xhunt.txt	# Reference: https://www.virustotal.com/gui/file/790e47348ed361bcb1b2d5e3f5ab7c95f3fb7b53b94b54ea0dffd93d8d0f6e0e/detection	102
 malware/zenith.txt	# BANNER_0_HASH-HOST=0a2fcba7744d4494a89b733485e79b9a	263
