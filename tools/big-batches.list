@@ -10,7 +10,6 @@ malicious/bad_service.txt	# Reference: https://app.validin.com/detail?find=46.17
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=5c636c5e11d7b8b7ec876664072a7cdb	97
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=62da52515cbc013164709491340e56f2	109
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=6cda8c93af38468bf26fdaf6d84531d9	704
-malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=c2161e7eb5ea41e04479db3f300327b3	1319
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=e42ebd7d624a210c78269fddcaea758f	110
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=ea4d1265d1cffb4b1ee4919cf8118d8b	61
 malicious/ek_clearfake-1.txt	# BODY_SHA1-HOST=c431f51578a5a1b835816eaeaec0a8cc913a6c17	151
@@ -28,13 +27,11 @@ malicious/ek_clearfake-1.txt	# TITLE-HOST/IP=PRO KIT	172
 malicious/ek_clearfake-1.txt	# TITLE-HOST=Secure Check	77
 malicious/ek_clearfake-1.txt	# TITLE-HOST=Secure Document Viewer	77
 malicious/ek_clearfake-1.txt	# TITLE-HOST=Сloudflare	67
-malicious/ek_clearfake-1.txt	# TITLE-IP=ACR Proxy	1901
 malicious/ek_clearfake.txt	# BANNER_0_HASH-HOST=2305cfd3c32b09bfe06c7ad2f90d44b1	1943
 malicious/ek_clearfake.txt	# BANNER_0_HASH-HOST=e315d6ad1e2c4d68dcc7fe74f7af3755	364
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=013af06a5926bc3a067f561f1a92a89e	1971
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=dd0be7d2331c7bc3d50e45d8e66690fb	1833
 malicious/ek_clearfake.txt	# FAVICON_HASH-HOST=e7ffe9c659d8c729e12e20dfe05509be	672
-malicious/ek_clearfake.txt	# HEADER_HASH-HOST=e4e083a118adbb676141	6677
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=%2Fsign-in%3Fop_token%3DzXj81EgVvYXV0aCKyAQoUNlo3Mm9IT2QzNk5uN3prM3BpcmgSCWF1dGhvcml6ZRoaaHR0cHM6Ly9hZG1pbi5ib29raW5nLmNvbS8qOnsiYXV0aF9hdHRlbXB0X2lkIjoiYjEzZGNlMjQtMGM5OS00YjJlLThiOGUtNjI0NjllN2Y1ZGQ5In0yK1lHOEtPZGcwYXplS1N1OG5VZ25uQ3pSci1MYkt5TXFxaVNWanNsMjV4WnM6BFMyNTZCBGNvZGUqEzCSipujlK4nOgBCAFjd1NXosDI&type=raw&ref_id=d55b617ed02#tab=host_pairs (# 2025-05-26)	158
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=090cd31ea891a2d6dec790789ed0ef07&type=hash&ref_id=88de2115b96#tab=host_pairs (# 2025-04-05)	563
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=2f2c7035bc5cf5a38260544dc439b137&type=hash&ref_id=7c3a486caaa#tab=host_pairs (# 2025-06-28)	161
@@ -165,14 +162,14 @@ malware/android_mellat.txt	# Reference: https://www.virustotal.com/gui/file/05d9
 malware/android_mellat.txt	# Reference: https://www.virustotal.com/gui/file/1bad8f904f486b45ceb721ab7e1760e7fd86226f247ed0e936e5c64e2379499c/detection	1113
 malware/android_mellat.txt	# Reference: https://www.virustotal.com/gui/file/3259b7b32967a97e94526025e154c2f46b1ea5df7fc1baa77980fd5dcfd38855/detection	1261
 malware/android_mellat.txt	# Reference: https://www.virustotal.com/gui/file/ae77476a0c84d8361867c7d3d38e9886d56d3b14ba6c171a21d14ede99debae0/detection	1153
-malware/android_mellat.txt	# Reference: https://www.virustotal.com/gui/ip-address/186.2.171.38/relations	3903
+malware/android_mellat.txt	# Reference: https://www.virustotal.com/gui/ip-address/186.2.171.38/relations	1092
 malware/android_pandarat.txt	# PATH-HOST=/mgmt-bat8f3e2a1b7c9	97
 malware/android_playpraetor.txt	# Reference: https://app.validin.com/detail?find=45.114.127.156&type=ip4&ref_id=9a9f7f94892#tab=resolutions (# 2025-08-14)	732
 malware/android_redhook.txt	# HEADER_HASH-HOST=f430fdc880884e9e4341	343
 malware/android_roamingmantis.txt	# BANNER_0_HASH-HOST=306d0876b60a78a7ef6fa578e4a934b0	212
 malware/android_roamingmantis.txt	# BANNER_0_HASH-HOST=5b4b5616472dbc958b8fe26ca9e501d6	363
 malware/android_roamingmantis.txt	# BODY_SHA1-HOST=13756ff5b03ad3aac27417cdfd83ef72464b9e3e	262
-malware/android_roamingmantis.txt	# CLASS_0_HASH-HOST=1073f1c0f4cc64cb10beaf0af3802045	4425
+malware/android_roamingmantis.txt	# CLASS_0_HASH-HOST=1073f1c0f4cc64cb10beaf0af3802045	3065
 malware/android_roamingmantis.txt	# CLASS_0_HASH-HOST=cf320955e4322491e07fbdab0dba82c0	160
 malware/android_roamingmantis.txt	# HEADER_HASH-HOST=f6624d205dd6af3f62c1	142
 malware/android_roamingmantis.txt	# Reference: https://app.validin.com/axon?find=91.204.226.220/30&type=ip4	124
@@ -376,12 +373,10 @@ malware/osx_atomic.txt	# BODY_SHA1-HOST=343f99eb087e0e4945f42c9df28ab4d2bed9c330
 malware/osx_atomic.txt	# CLASS_0_HASH-HOST=20ee0f8c13ee2b7899fd15466bcbc2b6	294
 malware/osx_atomic.txt	# FAVICON-HOST/IP=86d9c64e5faa853d12c208201843c41a	286
 malware/osx_atomic.txt	# FAVICON_HASH-HOST=a7eda883652648ec8df1e5542b6bb404	66
-malware/osx_atomic.txt	# FAVICON_HASH-HOST=d6e745171cfac6e2c662c147e4ed88ce	1743
 malware/osx_atomic.txt	# HEADER_HASH-HOST=f500a2389518f13abedc	92
 malware/osx_atomic.txt	# HOST-FAVICON_HASH=15de7ba168951fbe6ff133a1d5306c69	433
-malware/osx_atomic.txt	# TITLE-HOST/IP=Amnesia Panel — Login	4584
-malware/osx_atomic.txt	# TITLE-HOST= Global | eSports and Gaming Community	1420
-malware/osx_atomic.txt	# TITLE-HOST=Reset for macOS — via bash	773
+malware/osx_atomic.txt	# TITLE-HOST/IP=Amnesia Panel — Login	2401
+malware/osx_atomic.txt	# TITLE-HOST=Reset for macOS — via bash	449
 malware/osx_atomic.txt	# TITLE-HOST=Вход — automaticmachine	135
 malware/osx_fluttershell.txt	# HEADER_HASH-HOST=e5e17864cf229ea25b47	894
 malware/osx_nova.txt	# BANNER_0_HASH-HOST=203a34527d68551e4c8d935e285eca11	62
@@ -411,6 +406,7 @@ malware/silverfox.txt	# HEADER_HASH-HOST=e5e13f08dae4184ecdec	850
 malware/silverfox.txt	# HOST-TITLE=Embed XZ Page	81
 malware/silverfox.txt	# TITKE-HOST/IP=🔍 Income Tax Notice - Government of India	65
 malware/silverfox.txt	# TITLE-HOST=कर दंड सूचना - भारत सरकार	471
+malware/steamstealer.txt	# TITLE-HOST= Global | eSports and Gaming Community	894
 malware/tofsee.txt	# TITLE-IP=Сетевой монитор за 3 дня	474
 malware/tsundere.txt	# Reference: https://app.validin.com/detail?find=microsoft.591704.com&type=dom&ref_id=67f3faa1aa0#tab=host_pairs (# 2026-03-03)	243
 malware/tsundere.txt	# Reference: https://www.virustotal.com/gui/file/56058b92ce87a8e6a46b1b9a71e2cd0b32325e6a54e26d6e500f3b0b0f05cc0b/detection	166
