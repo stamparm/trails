@@ -45,6 +45,12 @@ jobs:
         working-directory: trails
         run: python3 tools/check_bare_ip.py
 
+      # Google, Cloudflare, every Shopify shop: thousands of sites behind one address. A page title
+      # search had put 24 of these into malware/ on 2026-12-30.
+      - name: No address of a big shared service
+        working-directory: trails
+        run: python3 tools/check_shared_ip.py
+
       # An icon or a page finds everybody who uses the same template: 57,900 such names were called APT,
       # a hospital among them, when their reports named a handful.
       - name: Nothing is listed only for how its page looks
