@@ -57,6 +57,12 @@ jobs:
         working-directory: trails
         run: python3 tools/check_lookalikes.py
 
+      # A search by one trait can bring thousands of names at once, and honest sites with them. Attackers use
+      # names bought lately: 40 random ones of a new big batch are looked up, and old owners stop it.
+      - name: No big batch full of old sites
+        working-directory: trails
+        run: python3 tools/check_big_batches.py
+
       # A sandbox also writes down the public torrent and DNS servers a sample used, and a search for a banner
       # finds honeypots. 29,900 such trails went on 2026-12-24, some fired on everybody who watched a torrent.
       - name: No public servers and no honeypots
