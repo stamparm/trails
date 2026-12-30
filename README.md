@@ -161,6 +161,7 @@ invent a new threat class by accident.
 - **No big batch full of old sites.** A search by one trait (page hash, icon, title) brings honest sites along. When such a batch has more than 60 names,
   `tools/check_big_batches.py` looks up 40 of them and refuses it when more than one in ten was registered five or more
   years ago. Take those out, or run it with `--update` when they are right, for example hacked sites from a report.
+  A shared DNS contact, a shared TXT record or the links on somebody's page are no proof at all: such a batch is always refused.
 - **No public servers and no honeypots.** A sandbox report lists every address a sample talked to, also
   the public torrent and DNS servers it used like everybody else. An address with dozens of open ports is a
   honeypot. `tools/check_noise.py` refuses both, and asks about the usual torrent ports 6881 and 51413. If the trail

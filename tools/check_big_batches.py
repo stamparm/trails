@@ -24,11 +24,14 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIST = os.path.join(ROOT, "tools", "big-batches.list")
 TRAIT = re.compile(r"validin|_hash|favicon|title|jarm|ja3|sha1|yara|banner|body", re.I)
+# these only say who sells the name, or whom somebody links to: the shop's 20,000 other customers did nothing wrong
+WEAK = re.compile(r"SOA_RNAME|TXT_FOR|NS_FOR|MX_FOR|HOST-[A-Z]+_LINKS", re.I)
 NAME = re.compile(r"^(?:[a-z0-9_-]+\.)+[a-z][a-z0-9-]+$")
 SECOND = set("co com org net gov edu ac go or me ltd web gob my biz sch ne gen nom info in".split())
 # an entry somebody commented out, in the middle of a batch: "# example.con  (no such TLD)"
 RETIRED = re.compile(r"^#\s*[^\s=]+\.[^\s=]+\s*(\(.*|#.*)?$")
 LIMIT, GROWTH, SAMPLE, ENOUGH, MAX_OLD, YEARS = 60, 1.25, 40, 20, 0.1, 5
+PLAIN = 1000  # a list without any trait in its comment is somebody's report, and is looked at only when it is this big
 
 
 def owned(name):
@@ -46,8 +49,8 @@ def batches(lines):
             continue
         if line.startswith("#"):
             if after:
-                if TRAIT.search(" ".join(comment)):
-                    yield comment[-1], names
+                if len(names) > PLAIN or TRAIT.search(" ".join(comment)) or WEAK.search(" ".join(comment)):
+                    yield next((_ for _ in comment if WEAK.search(_)), comment[-1]), names
                 comment, names, after = [], set(), False
             comment.append(line)
         elif line:
@@ -103,6 +106,8 @@ def main():
     assert old([("a.com", 0), ("b.com", today), ("c.com", 2001)], today) == ["c.com (2001)"]
     assert [len(_[1]) for _ in batches(["# Reference: https://a.b/c", "x.com", "# TITLE-HOST=y", "www.y.com", "# z.con  (no such TLD)", "a.z.com", "q.co.uk"])] == [2]
 
+    assert [_[0] for _ in batches(["# SOA_RNAME_FOR=shop.com", "# Reference: https://a.b/c", "x.com"])] == ["# SOA_RNAME_FOR=shop.com"]
+
     sizes = {}
     for path in sorted(glob.glob(os.path.join(ROOT, "mal*", "*.txt"))):
         with open(path, encoding="utf8", errors="replace") as f:
@@ -123,6 +128,10 @@ def main():
     where = servers() if todo else {}
     wrong = 0
     for key, names in todo:
+        if WEAK.search(key.partition("\t")[2]):
+            wrong += 1
+            print("[x] %s: %d names. A shared DNS contact, record or link is no proof, keep only what the source names" % (key.replace("\t", "  "), len(names)))
+            continue
         # some countries (.de, .it, .ru, .cn...) publish no dates: a batch of only those cannot be judged, and is let in
         dated = [_ for _ in names if _.rsplit(".", 1)[1] in where]
         known = sample(dated, lambda _: registered(_, where))
