@@ -123,12 +123,15 @@ def main():
     where = servers() if todo else {}
     wrong = 0
     for key, names in todo:
-        known = sample(names, lambda _: registered(_, where))
+        # some countries (.de, .it, .ru, .cn...) publish no dates: a batch of only those cannot be judged, and is let in
+        dated = [_ for _ in names if _.rsplit(".", 1)[1] in where]
+        known = sample(dated, lambda _: registered(_, where))
         found = old(known, today)
-        bad = len(known) < ENOUGH or len(found) > MAX_OLD * len(known)
+        few = len(known) < min(ENOUGH, len(dated) // 2)
+        bad = few or len(found) > MAX_OLD * len(known)
         wrong += bad
         print("[%s] %s: %d names, %d of %d looked up are %d+ years old %s" % ("x" if bad else "i", key.replace("\t", "  "), len(names), len(found), len(known), YEARS, ", ".join(found)))
-        if len(known) < ENOUGH:
+        if few:
             print("    Too few answers from the registries. Run it again later.")
     if wrong:
         print("[!] Sites this old were not bought by the attacker, they only share the trait. Take them out, or when they are right (hacked, or\n"
