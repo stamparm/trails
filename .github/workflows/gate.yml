@@ -51,6 +51,13 @@ jobs:
         working-directory: trails
         run: python3 tools/check_shared_ip.py
 
+      # 2,244 names of one page fingerprint came in one commit on 2026-12-31, one of many: "interlock"
+      # had 292,000 names, and no gang buys that many. Counted from the last published set, so that a batch
+      # that is too big stops every release until it is out.
+      - name: No thousands of entries at once
+        working-directory: trails
+        run: python3 tools/check_size.py
+
       # An icon or a page finds everybody who uses the same template: 57,900 such names were called APT,
       # a hospital among them, when their reports named a handful.
       - name: Nothing is listed only for how its page looks

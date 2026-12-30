@@ -158,6 +158,11 @@ invent a new threat class by accident.
   domains under one reference, whatever brought them there.
 - **No IP address without a port** in `malware/` and `malicious/`. An address changes hands within
   weeks, `IP:port` stays useful for years. Sinkholes are the exception.
+- **No thousands of entries at once.** A threat may gain 200 entries between two releases, one report, page hash,
+  title or address may bring 200 in all, and a threat may have 10,000 registered names. Nobody buys more for one
+  malware. List what the report itself names, not what a search for something similar finds. `tools/check_size.py`
+  stays red until the batch is out, and nothing new is published until then. `tools/size.list` has the exceptions
+  with their reasons. Names a malware generates itself (DGA) are the usual one.
 - **No big batch full of old sites.** A search by one trait (page hash, icon, title) brings honest sites along. When such a batch has more than 60 names,
   `tools/check_big_batches.py` looks up 40 of them and refuses it when more than one in ten was registered five or more
   years ago. Take those out, or run it with `--update` when they are right, for example hacked sites from a report.
