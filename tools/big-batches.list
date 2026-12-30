@@ -114,7 +114,7 @@ malicious/phishing.txt	# BANNER_0_HASH-HOST=920970c9aae5f4f3d72cd6375e26921f	130
 malicious/phishing.txt	# Generic (throwaway names, registered from October 2025 on)	9423
 malicious/phishing.txt	# Reference: https://www.validin.com/blog/aye_coruna_ios_exploit_kit_c2/	4398
 malicious/phishing.txt	# Reference: https://x.com/500mk500/status/2127795923937857967	1127
-malicious/phishing.txt	# Reference: https://x.com/KirkDerpca/status/2125932764369191129	6392
+malicious/phishing.txt	# Reference: https://x.com/KirkDerpca/status/2125932764369191129	6398
 malicious/savvyseahorse_tds.txt	# Reference: https://pastebin.com/pza2BkRF	2124
 malicious/upx_tds.txt	# Reference: https://www.virustotal.com/gui/ip-address/190.115.31.140/relations	1920
 malicious/woof.txt	# Reference: https://raw.githubusercontent.com/MBThreatIntel/TSS/master/woof.stix2	1822
@@ -189,7 +189,7 @@ malware/android_flubot.txt	# Reference: https://www.virustotal.com/gui/file/4400
 malware/android_fvncbot.txt	# Reference: https://cert.pl/en/posts/2026/03/fvncbot-analysis/	1914
 malware/android_hydra.txt	# Reference: https://app.validin.com/axon?find=83.97.73.197&type=ip	99
 malware/android_hydra.txt	# Reference: https://app.validin.com/axon?source=DNS&type=ip&find=85.209.11.207	70
-malware/android_joker.txt	# BANNER_0_HASH-HOST=f4a365aed24128ca41c1753ce7bf6367	717
+malware/android_joker.txt	# BANNER_0_HASH-HOST=f4a365aed24128ca41c1753ce7bf6367	722
 malware/android_joker.txt	# Reference: https://www.virustotal.com/gui/file/1c4e9cb08a462c57874b1db3664ca78eec6fa38cb6bd84b76b6d5911df8fb3c6/detection	1192
 malware/android_kraken.txt	# TITLE-HOST/IP=Kraken 2.0 — Painel	77
 malware/android_mellat.txt	# Reference: https://app.validin.com/detail?find=adsmanagera310.gmail.com&type=dom&ref_id=b6cdea36943#tab=dns	1348
@@ -371,19 +371,10 @@ malware/gh0strat.txt	# SERVER-HOST=Web_Asp/1.0	215
 malware/grmsk.txt	# Reference: https://app.validin.com/detail?find=6e80e6deef7f571ac5588dcbc9d2d9ae&type=hash#tab=host_pairs (# 2025-07-22)	298
 malware/guloader.txt	# Reference: https://www.virustotal.com/gui/ip-address/162.240.35.239/relations	3069
 malware/hacked_npmrepos.txt	# BANNER_0_HASH-HOST=c6ceb41ec343db8bb6fc0a8634139a39	290
-malware/interlock-1.txt	# BANNER_0_HASH-HOST=cec16abf4886e9672b4438092d6f19a7	100644
-malware/interlock-1.txt	# CLASS_0_HASH-HOST=1459fabb6d9b8f743cb5a4403a3fe6a2	236
-malware/interlock-2.txt	# BANNER_0_HASH-HOST=5c502150576ea63de881d38c0f125979	9676
-malware/interlock-2.txt	# HEADER_HASH-HOST=e68064a31f68061d378d	83384
-malware/interlock-2.txt	# HOST-SSDEEP=24:hYNpnjbJwtsvXD05oP/l8tUlj7WTSB3DqW19l/qkdKScSDsuH14j:MRfJ2sfDX6H22W19l/qqKcsu6j	4536
-malware/interlock-2.txt	# Reference: https://app.validin.com/detail?find=fdb3bbeb2ded480092b5136fd17aee1f&type=hash&ref_id=a41b41b8161#tab=host_pairs (# .digital filter)	3816
-malware/interlock-2.txt	# TITLE-HOST/IP=SOLANA SPIN	521
-malware/interlock.txt	# BANNER_0_HASH-HOST=8661315da6dd2d811776c9fa98370c88	80979
 malware/interlock.txt	# BODY_SHA1-HOST=6a35738e4b3247b804758ace1e2f00ab2efe1dc8	357
+malware/interlock.txt	# CLASS_0_HASH-HOST=1459fabb6d9b8f743cb5a4403a3fe6a2	236
 malware/interlock.txt	# Reference: https://app.validin.com/detail?find=27c79bf093cb49b7a8fc91eb61d804b2&type=hash&ref_id=6dd21c0d70b#tab=host_pairs (# 2025-05-14)	143
-malware/interlock.txt	# Reference: https://app.validin.com/detail?find=5ec2d7ef6200b2b4921b7911d47a9152&type=hash&ref_id=977a6ef820d#tab=host_pairs (# 2025-06-22)	1323
 malware/interlock.txt	# Reference: https://app.validin.com/detail?find=628603b44d892413b03d5847751e5ce7&type=hash&ref_id=5eaceaa6363#tab=host_pairs (# 2025-06-17)	115
-malware/interlock.txt	# Reference: https://app.validin.com/detail?type=hash&find=59fff8477ca31ab5962d9d9e14451580#tab=host_pairs (# 2025-06-22)	3810
 malware/kwampirsrat.txt	# Reference: https://blog.reversinglabs.com/hubfs/Blog/IOC%20list/Campaign_F_IOC.txt	1058
 malware/lummac2.txt	# BANNER_0_HASH-HOST=bfb0794b2d654ca83ae813255e4463ca	456
 malware/lummac2.txt	# CLASS_0_HASH-HOST=360d50806bcd747bad00c7f47c1c9ef1	67
