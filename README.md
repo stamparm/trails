@@ -5,7 +5,7 @@
 # Maltrail Trails
 
 Maltrail Trails is the static detection content for [Maltrail](https://github.com/stamparm/maltrail):
-millions of indicators, sorted into three threat classes, each one attributed to the report it was
+more than a million indicators, sorted into three threat classes, each one attributed to the report it was
 extracted from. "Trails" below is shorthand for Maltrail Trails.
 
 New content lands here daily. For the current size, see the newest
