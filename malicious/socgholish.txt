@@ -182,18 +182,14 @@ priority.expugements.com
 
 # Reference: https://github.com/CronUp/Malware-IOCs/blob/main/2022-04-21_SocGholish-FakeUpdates
 
-2ctmedia.com
 bonneltravel.com
 brannonsmiles.com
 codigodebarra.co
 pomdev.com
-vipveinsaz.com
 windsorbongvape.com
 1.widget.windsorbongvape.com
 connect.codigodebarra.co
-doors.vipveinsaz.com
 energy.pomdev.com
-matrix.2ctmedia.com
 patients.brannonsmiles.com
 stuff.bonneltravel.com
 

@@ -19542,7 +19542,6 @@ cookiecertificate.eu
 cookiefrog.net
 dealboxes.net
 jump.cookiefrog.net
-site-consent.dk
 site-consent.eu
 stats.dealboxes.net
 

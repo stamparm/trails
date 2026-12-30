@@ -9,7 +9,6 @@ amazonascash.com
 christopherchabannes.com
 onlinecasinopinup.xyz
 profille-cex-io.com
-raloco.com
 s127581-statspixel.com
 
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2023-10-05-v10433/1014
@@ -84,10 +83,6 @@ gpksanfrancisco.com
 
 informativosatelital.com
 nelubelei.com
-
-# Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2023-11-30-v10476/1172
-
-paradoxmarine.com
 
 # Reference: https://community.emergingthreats.net/t/ruleset-update-summary-2023-12-07-v10481/1190
 
