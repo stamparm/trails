@@ -86,7 +86,7 @@ A trail file is plain text. One indicator per line, blank lines and `#` comments
 213.152.161.100:47390
 ```
 
-An indicator may be a domain, a URL or `host/path`, an IPv4 address, an `IP:port` pair, a CIDR
+An indicator may be a domain (without a port, `evil.com:8080` matches nothing), a URL or `host/path`, an IPv4 address, an `IP:port` pair, a CIDR
 range, a JA3/JA4 fingerprint, a certificate hash, or a bracketed regular expression.
 
 **A TLS fingerprint says what it is.** Write it with its type, one per line, so a hash is never
