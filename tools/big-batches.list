@@ -89,7 +89,7 @@ malicious/magentocore.txt	# HEADER_HASH-HOST=e5e17f5ccbbdb2cafc2c	210
 malicious/magentocore.txt	# HEADER_HASH-HOST=f530cb231ed3c8492c47	84
 malicious/magentocore.txt	# Reference: https://app.validin.com/detail?find=194.67.193.6&type=ip4&ref_id=881dd3cda85#tab=resolutions	116
 malicious/magentocore.txt	# Reference: https://app.validin.com/detail?find=45.133.203.0%2F24&type=ip&ref_id=da5082cc1bb#tab=resolutions (# 2025-03-04)	191
-malicious/magentocore.txt	# Reference: https://app.validin.com/detail?find=45.88.3.0%2F24&type=ip&ref_id=91b18e17fe2#tab=resolutions	175
+malicious/magentocore.txt	# Reference: https://app.validin.com/detail?find=45.88.3.0%2F24&type=ip&ref_id=91b18e17fe2#tab=resolutions	174
 malicious/magentocore.txt	# Reference: https://app.validin.com/detail?find=78.128.112.221&type=ip4&ref_id=a93a4c303e6#tab=resolutions	148
 malicious/magentocore.txt	# Reference: https://app.validin.com/detail?find=Attention%20Notice&type=raw&ref_id=131c0406d8d#tab=host_pairs	106
 malicious/magentocore.txt	# Reference: https://app.validin.com/detail?find=ec798f07ee6774932f2beadd1b9ad5b9&type=hash&ref_id=202b58f8a9e#tab=host_pairs	66
