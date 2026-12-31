@@ -26,6 +26,7 @@ malicious/ek_clearfake.txt	# BANNER_0_HASH-HOST=e315d6ad1e2c4d68dcc7fe74f7af3755
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=013af06a5926bc3a067f561f1a92a89e	1971
 malicious/ek_clearfake.txt	# CLASS_0_HASH-HOST=dd0be7d2331c7bc3d50e45d8e66690fb	1833
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=%2Fsign-in%3Fop_token%3DzXj81EgVvYXV0aCKyAQoUNlo3Mm9IT2QzNk5uN3prM3BpcmgSCWF1dGhvcml6ZRoaaHR0cHM6Ly9hZG1pbi5ib29raW5nLmNvbS8qOnsiYXV0aF9hdHRlbXB0X2lkIjoiYjEzZGNlMjQtMGM5OS00YjJlLThiOGUtNjI0NjllN2Y1ZGQ5In0yK1lHOEtPZGcwYXplS1N1OG5VZ25uQ3pSci1MYkt5TXFxaVNWanNsMjV4WnM6BFMyNTZCBGNvZGUqEzCSipujlK4nOgBCAFjd1NXosDI&type=raw&ref_id=d55b617ed02#tab=host_pairs (# 2025-05-26)	158
+malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=090cd31ea891a2d6dec790789ed0ef07&type=hash&ref_id=88de2115b96#tab=host_pairs (# 2025-04-05)	544
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=2f2c7035bc5cf5a38260544dc439b137&type=hash&ref_id=7c3a486caaa#tab=host_pairs (# 2025-06-28)	161
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=6018807017afead14417566f975ffdb4&type=hash#tab=host_pairs (# 2025-06-03)	121
 malicious/ek_clearfake.txt	# Reference: https://app.validin.com/detail?find=6018807017afead14417566f975ffdb4&type=hash&ref_id=9eceab0b704#tab=host_pairs (# 2025-12-01)	184
@@ -77,6 +78,7 @@ malicious/havoc.txt	# Reference: https://app.validin.com/detail?type=hash&find=f
 malicious/keitaro_tds.txt	# Reference: https://gist.github.com/viriback/3055d43dce8567e2f4f83818acd4c96b	1056
 malicious/keitaro_tds.txt	# Reference: https://github.com/infobloxopen/threat-intelligence/pull/134/changes#diff-11fa6daaefa5efca114dc6312e1a6bcca68303ad4f906e63df1b50ca63a60ae9	2110
 malicious/magentocore.txt	# BANNER_0_HASH-HOST=3a784d3a0ce3a834d503a491bd8bc1b9	132
+malicious/magentocore.txt	# BANNER_0_HASH-HOST=820ce243cc37fb5931418f3f53408992	148
 malicious/magentocore.txt	# BANNER_0_HASH-HOST=cd7be40625f97601692ae0f33b5c0960	124
 malicious/magentocore.txt	# HEADER_HASH-HOST=e5e17f5ccbbdb2cafc2c	210
 malicious/magentocore.txt	# HEADER_HASH-HOST=f530cb231ed3c8492c47	84
@@ -139,6 +141,8 @@ malware/android_flubot.txt	# Reference: https://www.virustotal.com/gui/file/4400
 malware/android_fvncbot.txt	# Reference: https://cert.pl/en/posts/2026/03/fvncbot-analysis/	1914
 malware/android_hydra.txt	# Reference: https://app.validin.com/axon?find=83.97.73.197&type=ip	99
 malware/android_hydra.txt	# Reference: https://app.validin.com/axon?source=DNS&type=ip&find=85.209.11.207	70
+malware/android_joker.txt	# BANNER_0_HASH-HOST=f4a365aed24128ca41c1753ce7bf6367	708
+malware/android_joker.txt	# Reference: https://www.virustotal.com/gui/file/1c4e9cb08a462c57874b1db3664ca78eec6fa38cb6bd84b76b6d5911df8fb3c6/detection	1146
 malware/android_kraken.txt	# TITLE-HOST/IP=Kraken 2.0 — Painel	77
 malware/android_mellat.txt	# Reference: https://app.validin.com/detail?find=adsmanagera310.gmail.com&type=dom&ref_id=b6cdea36943#tab=dns	1348
 malware/android_mellat.txt	# Reference: https://app.validin.com/detail?find=ngjit&type=raw&ref_id=d6665724686#tab=host_pairs_v2	1114

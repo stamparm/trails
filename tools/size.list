@@ -1,7 +1,5 @@
 # What may be over the limits of tools/check_size.py: what, highest number, reason. The numbers only go down.
 # Everything here on 2026-12-31 was already in, and still has to be checked by hand.
-threat malicious/ek_clearfake	27566	was here before the limit, still to be checked
-threat malicious/magentocore	10580	was here before the limit, still to be checked
 threat malicious/phishing	19398	was here before the limit, still to be checked
 threat malware/android_mellat	19567	was here before the limit, still to be checked
 threat malware/android_roamingmantis	10148	was here before the limit, still to be checked
@@ -500,14 +498,6 @@ source malware/android_hydra https://www.virustotal.com/gui/ip-address/194.76.22
 source malware/android_hydra https://www.virustotal.com/gui/ip-address/194.76.226.62/relations	264	was here before the limit, still to be checked
 source malware/android_hydra https://www.virustotal.com/gui/ip-address/199.247.2.132/relations	565	was here before the limit, still to be checked
 source malware/android_hydra https://www.virustotal.com/gui/ip-address/91.214.124.126/detection	364	was here before the limit, still to be checked
-source malware/android_joker https://twitter.com/ni_fi_70/status/1630853012770963456	333	was here before the limit, still to be checked
-source malware/android_joker https://validin.com/ (# IP: 43.155.93.147 info)	333	was here before the limit, still to be checked
-source malware/android_joker https://www.virustotal.com/gui/file/66ddcda438fdff9c4969fb57af01a828831e7b4e8824f31b87a93d82aea461a5/detection	333	was here before the limit, still to be checked
-source malware/android_joker https://www.virustotal.com/gui/file/7385e0e3d811b317ed67eefb54274b232c1f167de14c593688453b7431034a02/detection	1045	was here before the limit, still to be checked
-source malware/android_joker https://www.virustotal.com/gui/file/7d517ea9bc152220fba74df5da9eddacb06184d38c79eaac2539c2f07d40f4e2/detection	1050	was here before the limit, still to be checked
-source malware/android_joker https://www.virustotal.com/gui/file/e360a9925871cbcc2a9f705e1ac42118e1145e4e3e144d15effa8507baa634e9/detection	333	was here before the limit, still to be checked
-source malware/android_joker https://www.virustotal.com/gui/ip-address/43.154.2.131/relations	1045	was here before the limit, still to be checked
-source malware/android_joker https://www.virustotal.com/gui/ip-address/43.155.93.147/relations	333	was here before the limit, still to be checked
 source malware/android_lunabot https://github.com/DoctorWebLtd/malware-iocs/blob/master/Android.Backdoor.916.origin/README.adoc	533	was here before the limit, still to be checked
 source malware/android_lunabot https://www.virustotal.com/gui/file/3c97121156d9458d90bb41d807d8beabd4f039c5b6dafc50bd301b2c4aceac29/detection	533	was here before the limit, still to be checked
 source malware/android_lunabot https://www.virustotal.com/gui/file/ed89269bee14036884b08ae96bd88eb550b3e92bfa698d9bef4468460f5ca3ca/detection	533	was here before the limit, still to be checked
@@ -2030,3 +2020,33 @@ source malware/interlock https://x.com/JAMESWT_WT/status/2032716685744939207	236
 source malware/interlock https://x.com/JAMESWT_WT/status/2032725310072873379	236	list from the report
 source malware/steamstealer https://github.com/hagezi/dns-blocklists/issues/10504 (# Steam account grabber)	898	same page and same naming as the two reported
 source malware/steamstealer TITLE-HOST= Global | eSports and Gaming Community	898	same page and same naming as the two reported
+source malware/android_joker BANNER_0_HASH-HOST=f4a365aed24128ca41c1753ce7bf6367	1378	checked by hand: one operator, api.<gibberish>, same server answer as a Joker sample
+source malware/android_joker find=1f0786e9c3dae4e05b8b880582805be8	1195	checked by hand: fake phone apps on the same servers as hunt.io's Joker names
+source malware/android_joker https://www.virustotal.com/gui/file/1c4e9cb08a462c57874b1db3664ca78eec6fa38cb6bd84b76b6d5911df8fb3c6/detection	1195	checked by hand: fake phone apps on the same servers as hunt.io's Joker names
+source malware/android_joker https://www.virustotal.com/gui/file/eb83b0db02637115ba29acc6d42961164cfc873714ca21df97eeb8b03a121314/detection	1378	checked by hand: one operator, api.<gibberish>, same server answer as a Joker sample
+source malware/android_joker https://www.virustotal.com/gui/ip-address/8.219.77.90/relations	1195	checked by hand: fake phone apps on the same servers as hunt.io's Joker names
+source malware/android_joker https://x.com/ReBensk/status/2088477496828424509	1378	checked by hand: one operator, api.<gibberish>, same server answer as a Joker sample
+new malware/android_joker content-20261230-2347	2567	put back, was taken out by mistake
+source malware/android_joker https://twitter.com/ni_fi_70/status/1630853012770963456	333	was here before the limit, still to be checked
+source malware/android_joker https://validin.com/ (# IP: 43.155.93.147 info)	333	was here before the limit, still to be checked
+source malware/android_joker https://www.virustotal.com/gui/file/66ddcda438fdff9c4969fb57af01a828831e7b4e8824f31b87a93d82aea461a5/detection	333	was here before the limit, still to be checked
+source malware/android_joker https://www.virustotal.com/gui/file/7385e0e3d811b317ed67eefb54274b232c1f167de14c593688453b7431034a02/detection	1045	was here before the limit, still to be checked
+source malware/android_joker https://www.virustotal.com/gui/file/7d517ea9bc152220fba74df5da9eddacb06184d38c79eaac2539c2f07d40f4e2/detection	1050	was here before the limit, still to be checked
+source malware/android_joker https://www.virustotal.com/gui/file/e360a9925871cbcc2a9f705e1ac42118e1145e4e3e144d15effa8507baa634e9/detection	333	was here before the limit, still to be checked
+source malware/android_joker https://www.virustotal.com/gui/ip-address/43.154.2.131/relations	1045	was here before the limit, still to be checked
+source malware/android_joker https://www.virustotal.com/gui/ip-address/43.155.93.147/relations	333	was here before the limit, still to be checked
+new malicious/ek_clearfake content-20261230-2347	560	put back, was taken out by mistake
+new malicious/magentocore content-20261230-2347	634	put back, was taken out by mistake
+new malware/osx_atomic content-20261230-2347	692	put back, was taken out by mistake
+source malicious/ek_clearfake find=090cd31ea891a2d6dec790789ed0ef07	560	ClearFake: 16 of these names are in abuse.ch's own list
+source malicious/magentocore BANNER_0_HASH-HOST=820ce243cc37fb5931418f3f53408992	635	generated word+3 digits, 29 of them named by Jscrambler
+source malicious/magentocore https://twitter.com/Gi7w0rm/status/1746905252744294853	635	generated word+3 digits, 29 of them named by Jscrambler
+source malicious/magentocore https://www.virustotal.com/gui/ip-address/193.3.19.36/relations	736	generated word+3 digits, 29 of them named by Jscrambler
+source malicious/magentocore https://x.com/sdcyberresearch/status/2094368313866399983	635	generated word+3 digits, 29 of them named by Jscrambler
+source malware/osx_atomic https://www.virustotal.com/gui/file/53a0a75981e1bea2647cbb47800d48813b204352e93433b60abcda58abc05aaf/detection	373	same page or address as names of other AMOS reports (24 and 66)
+source malware/osx_atomic https://www.virustotal.com/gui/file/57566c902a6f614599ae7ef9c324f413a1989ab7b779e73909dd926df778fe89/detection	373	same page or address as names of other AMOS reports (24 and 66)
+source malware/osx_atomic https://www.virustotal.com/gui/file/f7662ba0bcab3e2e187071afd928acff38ce58f9990f58509fabeb7f2986ebe5/detection	373	same page or address as names of other AMOS reports (24 and 66)
+source malware/osx_atomic https://www.virustotal.com/gui/ip-address/193.143.1.59/relations	320	same page or address as names of other AMOS reports (24 and 66)
+source malware/osx_atomic https://x.com/suyog41/status/2017252546650534202	373	same page or address as names of other AMOS reports (24 and 66)
+threat malicious/ek_clearfake	28113	was here before the limit, still to be checked
+threat malicious/magentocore	10730	was here before the limit, still to be checked

@@ -94,7 +94,9 @@ def git(*args):
 def published():
     """(release, files) of the newest published set"""
     release = max(_.rpartition("/")[2] for _ in git("ls-remote", "--tags", "origin", "content-*").decode().split() if "/content-" in _)
-    git("fetch", "-q", "--depth", "1", "origin", "refs/tags/" + release)
+    # --depth would cut the history of a full clone short, so only where it is short already (GitHub)
+    shallow = git("rev-parse", "--is-shallow-repository").decode().strip() == "true"
+    git("fetch", "-q", *(["--depth", "1"] if shallow else []), "origin", "refs/tags/" + release)
     with tarfile.open(fileobj=io.BytesIO(git("archive", "FETCH_HEAD", "malware", "malicious"))) as tar:
         return release, [(_.name, tar.extractfile(_).read().decode("utf8", "replace").splitlines()) for _ in tar if _.name.endswith(".txt")]
 
