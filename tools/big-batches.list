@@ -9,7 +9,7 @@ malicious/bad_service.txt	# Reference: https://app.validin.com/detail?find=46.17
 malicious/browser_locker.txt	# Reference: https://app.validin.com/axon?type=ip&limit=1000000&find=157.230.4.182	4265
 malicious/browser_locker.txt	# Reference: https://www.virustotal.com/gui/ip-address/137.184.55.77/relations	7159
 malicious/browser_locker.txt	# Reference: https://www.virustotal.com/gui/ip-address/159.223.153.123/relations	5853
-malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=5c636c5e11d7b8b7ec876664072a7cdb	97
+malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=5c636c5e11d7b8b7ec876664072a7cdb	96
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=62da52515cbc013164709491340e56f2	109
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=e42ebd7d624a210c78269fddcaea758f	110
 malicious/ek_clearfake-1.txt	# BANNER_0_HASH-HOST=ea4d1265d1cffb4b1ee4919cf8118d8b	61

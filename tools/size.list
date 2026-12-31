@@ -2094,7 +2094,7 @@ source malware/osx_atomic https://x.com/Crose_96/status/1972756686298648592	614	
 source malware/osx_atomic https://x.com/RussianPanda9xx/status/1908595970352218609	211	same page or address as names of other AMOS reports
 source malware/osx_atomic https://x.com/banthisguy9349/status/1926982451722682697	211	same page or address as names of other AMOS reports
 threat malicious/browser_locker	19739	generated names of one tech support scam (eobyst7.ml, bulet.live, tojimg.xyz are reported), all on its own servers
-threat malicious/ek_clearfake	31596	ClearFake: generated names with one page, the bought names only, no random subdomains
+threat malicious/ek_clearfake	31595	ClearFake: generated names with one page, the bought names only, no random subdomains
 threat malicious/magentocore	10731	generated word+3 digits, 29 of them named by Jscrambler
 threat malicious/phishing	22336	Coruna: random 7 letter names with the page from the Validin report
 threat malware/android_roamingmantis	11069	random .cn names on the servers of the reported sample

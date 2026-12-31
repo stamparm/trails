@@ -13,7 +13,7 @@ passed the gate. So there are three limits, and all of them count the whole thre
 
 NEW is measured from the last published set and not from the last commit: a batch that is too big keeps the gate
 red until it is out, otherwise the next small commit would publish it. Exceptions are lines in tools/size.list:
-what, highest number, reason. An exception for NEW names the release it starts from, so it ends with the next one.
+what, highest number, reason. A threat on that list may still gain NEW names over its number. An exception for NEW names the release it starts from, so it ends with the next one.
 """
 
 import collections
@@ -120,6 +120,15 @@ def check():
     assert measure({"m": many}, {}, {"m": {"o.com"}}, "r") == [("new m r", NEW + 1, NEW)]
     assert not measure({"m": many}, {}, {"other": many}, "r") and not measure({"m": many}, {}, {"m": {"n1.com"}}, "r")
 
+    listed = {"threat m": 20000, "source m u": 300}
+    assert not over_list([("threat m", 20000 + NEW, THREAT), ("source m u", 300, SOURCE)], listed)
+    assert len(over_list([("threat m", 20001 + NEW, THREAT), ("source m u", 301, SOURCE), ("threat n", THREAT + 1, THREAT)], listed)) == 3
+
+
+def over_list(over, allowed):
+    """What is over its number in the list. A threat that is on the list may still gain NEW names, or no report about it could be added"""
+    return [_ for _ in over if _[1] > allowed.get(_[0], 0) + (NEW if _[0] in allowed and _[0].startswith("threat ") else 0)]
+
 
 def main():
     check()
@@ -146,7 +155,7 @@ def main():
                     f.write("%s\t%d\t%s\n" % (what, min(size[what], allowed[what]), rest.partition("\t")[2]))
         return 0
 
-    wrong = [_ for _ in over if _[1] > allowed.get(_[0], 0)]
+    wrong = over_list(over, allowed)
     for what, number, limit in wrong:
         print("[x] %s: %d entries, %d allowed" % (what, number, max(limit, allowed.get(what, 0))))
     if wrong:
