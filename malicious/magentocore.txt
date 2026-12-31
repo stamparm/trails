@@ -1140,7 +1140,6 @@ quicdn.com
 # Reference: https://raw.githubusercontent.com/gwillem/magento-malware-scanner/master/rules/burner-domains.txt
 # Reference: https://www.virustotal.com/gui/ip-address/185.202.103.37/relations
 
-jcloudcdn.com
 megalith-games.com
 abuse-js.link
 account-mage.su

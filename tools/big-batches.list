@@ -357,7 +357,7 @@ malware/osx_nova.txt	# TITLE-HOST=Pump fun x Padre | Official Partnership Progra
 malware/osx_phexiabot.txt	# BANNER_0_HASH-HOST=6d3492a1d4eecc3d72c3e50ef2512d81	63
 malware/osx_readerupdate.txt	# Reference: https://www.virustotal.com/gui/file/40a0e33481a83034a6ae92d22b3a0b9d3ac7e8101973edf236f2889415d66797/detection	284
 malware/osx_xcsset.txt	# FAVICON_HASH-HOST=4772669aa5af8af47568e01cb1445f8f	135
-malware/overlord.txt	# TITLE-HOST/IP=Overlord Login	157
+malware/overlord.txt	# TITLE-HOST/IP=Overlord Login	156
 malware/peaklight.txt	# Reference: https://urlscan.io/search/#page.title.keyword%3A%22Verify%20You%20Are%20Human%22	137
 malware/phorpiex.txt	# FAVICON_HASH-HOST=963613545b7913abd55b7334e069288b	105
 malware/phorpiex.txt	# Reference: https://github.com/ti-research-io/ti/blob/main/DGA/Phorpiex/DGALIST-Phorpiex.txt	2733
