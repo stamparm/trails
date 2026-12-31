@@ -52,3 +52,67 @@ router.bitcomet.com         BitComet
 95.215.19.53        Njalla, https://dns.njal.la
 194.242.2.2         Mullvad
 116.203.104.203     ns4.opennic.glue, https://wiki.opennic.org/tier_2_unbound
+77.88.8.8           Yandex
+77.88.8.1           Yandex
+114.114.114.114     114DNS
+223.5.5.5           AliDNS
+223.6.6.6           AliDNS
+119.29.29.29        DNSPod
+
+# Clocks. Malware asks them for the date, so does every computer
+129.6.15.25         NIST, https://tf.nist.gov/tf-cgi/servers.cgi
+129.6.15.26         NIST
+129.6.15.27         NIST
+129.6.15.28         NIST
+129.6.15.29         NIST
+129.6.15.30         NIST
+129.6.15.32         NIST
+132.163.96.1        NIST
+132.163.96.2        NIST
+132.163.96.3        NIST
+132.163.96.4        NIST
+132.163.96.5        NIST
+132.163.96.6        NIST
+132.163.97.1        NIST
+132.163.97.2        NIST
+132.163.97.3        NIST
+132.163.97.4        NIST
+132.163.97.5        NIST
+132.163.97.6        NIST
+132.163.97.7        NIST
+
+# Tor: the directory servers every client has built in, today's and retired ones (src/app/config/auth_dirs.inc)
+128.31.0.34         moria1, earlier
+128.31.0.39         moria1
+217.196.147.77      tor26
+86.59.21.38         tor26, earlier
+45.66.35.11         dizum
+45.66.33.45         dizum, earlier
+194.109.206.212     dizum, earlier
+66.111.2.131        Serge
+131.188.40.189      gabelmoo
+212.112.245.170     gabelmoo, earlier
+193.23.244.244      dannenberg
+91.223.231.13       maatuska
+171.25.193.9        maatuska, earlier
+216.218.219.41      Faravahar
+154.35.175.225      Faravahar, earlier
+154.35.32.5         Faravahar, earlier
+199.58.81.140       longclaw
+199.254.238.52      longclaw, earlier
+204.13.164.118      bastet, now sekhmet
+208.83.223.34       urras, retired
+76.73.17.194        turtles, retired
+37.218.247.217      Bifroest
+82.94.251.203       Tonga, retired
+
+# Tor: bridges built into Tor Browser and Brave
+146.57.248.225      bridge
+192.95.36.142       bridge
+193.11.166.194      bridge
+209.148.46.65       bridge
+37.218.245.14       bridge
+45.145.95.6         bridge
+51.222.13.177       bridge
+85.31.186.26        bridge
+85.31.186.98        bridge

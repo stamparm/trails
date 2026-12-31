@@ -85,3 +85,7 @@ malware/qakbot.txt 90.74.16.202
 malware/qakbot.txt 90.74.16.3
 malware/remcos.txt 188.190.9.32
 malware/remcos.txt 93.123.109.154
+
+# Reported as malware in 2023, a Tor server on the same port only later
+malware/bandit.txt 45.141.215.226
+malicious/metasploit.txt 212.41.17.53

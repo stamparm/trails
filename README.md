@@ -168,7 +168,7 @@ invent a new threat class by accident.
   years ago. Take those out, or run it with `--update` when they are right, for example hacked sites from a report.
   A shared DNS contact, a shared TXT record or the links on somebody's page are no proof at all: such a batch is always refused.
 - **No public servers and no honeypots.** A sandbox report lists every address a sample talked to, also
-  the public torrent and DNS servers it used like everybody else. An address with dozens of open ports is a
+  the public torrent, DNS and Tor servers it used like everybody else. The list has every Tor server since 2012 (`tools/public_ports.py` adds the newest). An address with dozens of open ports is a
   honeypot. `tools/check_noise.py` refuses both, and asks about the usual torrent ports 6881 and 51413. If the trail
   is right anyway, add `file address` to `tools/many-ports.allow`.
 - **It assembles** — the same code the publisher runs.

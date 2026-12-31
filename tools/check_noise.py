@@ -2,10 +2,11 @@
 """No public server and no honeypot in malware/ and malicious/.
 
     python3 tools/check_noise.py          # report, exit 1 on findings
-    python3 tools/check_noise.py --live   # the same, also against today's lists of public trackers and STUN servers
+    python3 tools/check_noise.py --live   # the same, also against today's lists of trackers, STUN, Tor and Electrum servers
 
 Both come from lists that were copied without looking. A sandbox reports every address a sample talked to, also the
-public torrent and DNS servers (tools/public-servers.list). A search for a banner also finds honeypots, and those answer
+public torrent and DNS servers (tools/public-servers.list), and the Tor servers (tools/public-ports.gz: only that very IP:port,
+see tools/public_ports.py). A search for a banner also finds honeypots, and those answer
 on every port: in 2024 one search brought 91 of them with 29,522 IP:port trails, as Gafgyt servers.
 
 More than PORTS ports of one address under one reference count as a honeypot. A trail on a port that torrent clients
@@ -20,6 +21,8 @@ import re
 import sys
 import time
 import urllib.request
+
+import public_ports
 
 PILES = ("malware", "malicious")
 PORTS = 30
@@ -57,7 +60,21 @@ def live():
     return retval
 
 
-def findings(root, public, allowed):
+def ports_in_use():
+    """IP:port of Tor and Electrum servers. Only today's list comes from outside, and without it the file still has the rest."""
+
+    retval = public_ports.load()[1]
+    if len(retval) < 100000:
+        sys.exit("[!] only %d servers in tools/public-ports.gz" % len(retval))
+    if "--live" in sys.argv[1:]:
+        try:
+            retval |= public_ports.today()
+        except (OSError, ValueError) as ex:
+            print("[!] no list of today's Tor servers (%s), only the file was used" % ex)
+    return retval
+
+
+def findings(root, public, servers, allowed):
     for pile in PILES:
         for dirpath, _, names in os.walk(os.path.join(root, pile)):
             for name in sorted(names):
@@ -76,6 +93,8 @@ def findings(root, public, allowed):
                         address, port = match.group(1).lower(), match.group(2)
                         if address in public:
                             yield "%s:%d  %s is a public server (%s)" % (shown, number, line.strip(), public[address])
+                        elif port and "%s:%s" % (address, port) in servers and (shown, address) not in allowed:
+                            yield "%s:%d  %s is (or was) a public Tor or Electrum server" % (shown, number, line.strip())
                         if port in TORRENT and (shown, address) not in allowed:
                             yield "%s:%d  %s is a torrent port, is it really malware?" % (shown, number, line.strip())
                         if port:
@@ -89,13 +108,14 @@ def main():
     public = live() if "--live" in sys.argv[1:] else {}
     public.update((_[0], _[1].strip()) for _ in words("public-servers.list"))
     allowed = set((_[0], _[1].strip()) for _ in words("many-ports.allow"))
-    bad = list(findings(os.path.dirname(HERE), public, allowed))
+    servers = ports_in_use()
+    bad = list(findings(os.path.dirname(HERE), public, servers, allowed))
     for each in bad:
         print("[!] %s" % each)
     if bad:
         print("[!] %d finding(s): take them out, or if one is right, put 'file address' in tools/many-ports.allow" % len(bad))
         return 1
-    print("[i] no public servers, no honeypots (%d public, %d allowed)" % (len(public), len(allowed)))
+    print("[i] no public servers, no honeypots (%d public, %d Tor and Electrum, %d allowed)" % (len(public), len(servers), len(allowed)))
     return 0
 
 
