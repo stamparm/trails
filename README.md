@@ -208,8 +208,9 @@ can be maintained, commercially licensed and later made available under CC BY 4.
 Maltrail Trails. A submission that is not accepted or incorporated is not assigned merely because
 you sent it. If you do not agree to those terms, do not submit material for inclusion.
 
-5. **False positives** and **false negatives** in trail data — please open an ordinary [issue](https://github.com/stamparm/trails/issues)
-or [pull request](https://github.com/stamparm/trails/pulls).
+5. **False positives** and **false negatives** in trail data: the fastest way is a right-click on the
+threat in Maltrail 4.0 and then *Report to Maltrail*. An ordinary [issue](https://github.com/stamparm/trails/issues)
+or [pull request](https://github.com/stamparm/trails/pulls) is fine too.
 
 ## Derived blocklist
 
