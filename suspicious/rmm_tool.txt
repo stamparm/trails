@@ -27028,8 +27028,3 @@ hub.swiftvtu.com
 131.226.2.7:443
 131.226.2.7:8041
 altadevelopment.de
-
-# Reference: https://x.com/volrant136/status/2139058322095645121
-# TITLE-HOST/IP=Liquid — RMM Panel
-
-moreheadpools.app
