@@ -18788,3 +18788,12 @@ zs81601425.follow707.cloud
 zt49818598.war740.engineer
 zv3305370.weekend956.agency
 zx61673924.arch535.industries
+
+# Reference: https://sourcedefense.com/resources/sd-research/magecarts-blockchain-campaign-reaches-118-contracts-and-moves-to-new-domains/
+
+cedarmotive.com
+everthimble.com
+holperfield.com
+kaltravo.com
+minsprocket.com
+mossywindow.com
